@@ -2629,5 +2629,35 @@
     "imagem": "https://repository-images.githubusercontent.com/304836585/41e0a531-1111-4287-966e-fe423b337ac0",
     "primeiro_passo": "Teste na demo aberta (ezbookkeeping-demo.mayswind.net). Para instalar: `docker run -p8080:8080 mayswind/ezbookkeeping` e abra http://localhost:8080. Em português do Brasil.",
     "testado": false
+  },
+  {
+    "nome": "Diagram Design",
+    "repo": "cathrynlavery/diagram-design",
+    "url": "https://github.com/cathrynlavery/diagram-design",
+    "tipo": "skill",
+    "categoria": "visual",
+    "destaque": "alta",
+    "o_que_faz": "Skill que faz o agente desenhar diagramas com cara de revista: arquitetura, fluxo, sequência, quadrante, linha do tempo e mais 52 tipos, cada um num arquivo HTML que abre com dois cliques.",
+    "para_que_serve": [
+      "Explicar um sistema ou um processo com um diagrama bonito sem abrir ferramenta de desenho",
+      "Fazer diagramas com as cores e fontes da sua marca, copiadas do seu site",
+      "Redesenhar diagramas feitos no draw.io, Mermaid ou Excalidraw e exportar em PNG"
+    ],
+    "alternativa_a": "Mermaid e draw.io",
+    "precisa": [
+      "Claude Code",
+      "Terminal"
+    ],
+    "atencao": "Funciona também no Codex, Cursor e Copilot. Não tem servidor nem coleta de dados; o diagrama só busca as fontes no Google Fonts quando é aberto. Só instale pelo repositório oficial: há cópias com o mesmo nome.",
+    "atencao_forte": false,
+    "licenca": "MIT",
+    "licenca_alerta": false,
+    "estrelas": "77k",
+    "ultimo_push": "01/12/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/231c4b191ae0f4ae64fd7de2bfab1754ff1ae180c9cbcecf4805345b3a8252dd/cathrynlavery/diagram-design",
+    "primeiro_passo": "No Claude Code: `/plugin marketplace add cathrynlavery/diagram-design` e depois `/plugin install diagram-design@diagram-design`. Em outros agentes: `npx skills add cathrynlavery/diagram-design`.",
+    "testado": false
   }
 ]

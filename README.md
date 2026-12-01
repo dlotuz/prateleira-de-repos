@@ -1,6 +1,6 @@
 # Prateleira de Repositórios
 
-Repositórios de IA de código aberto, separados pelo que você quer fazer. São 92 até agora. Cada um diz o que faz, o que precisa para rodar, quanto custa e qual produto conhecido ele substitui.
+Repositórios de IA de código aberto, separados pelo que você quer fazer. São 93 até agora. Cada um diz o que faz, o que precisa para rodar, quanto custa e qual produto conhecido ele substitui.
 
 **Versão com filtros:** https://www.productweekly.com.br/prateleira
 
@@ -29,6 +29,7 @@ Antes de instalar, verifique este repositório: <link do repositório>. Leia o R
 - [anarlog](#anarlog): Anotador de reuniões no estilo do Granola, que roda no computador.
 - [Claude Code Safety Net](#claude-code-safety-net): Trava de segurança que roda antes de cada comando do agente e bloqueia o que é destrutivo, como apagar pastas, desfazer trabalho no Git ou ler arquivos de senha.
 - [claude-video (/watch)](#claude-video-watch): Dá ao Claude a capacidade de assistir um vídeo.
+- [Diagram Design](#diagram-design): Skill que faz o agente desenhar diagramas com cara de revista.
 - [Emil Kowalski Skills](#emil-kowalski-skills): 19 skills de design engineering do Emil Kowalski (ex-Vercel e Linear) para animação e acabamento de interface: escolhem a curva e a duração certas, revisam animações, coordenam o que se mexe junto e testam a tela com dados extremos.
 - [FFmpeg Skill](#ffmpeg-skill): Dá ao agente de código um editor de vídeo local.
 - [Firecrawl](#firecrawl): Lê sites inteiros e devolve o conteúdo limpo, em Markdown ou JSON, pronto para um agente usar.
@@ -51,7 +52,7 @@ Antes de instalar, verifique este repositório: <link do repositório>. Leia o R
 - [Ler, pesquisar e escrever](#ler-pesquisar-e-escrever) (5)
 - [Transcrever e trabalhar com voz](#transcrever-e-trabalhar-com-voz) (6)
 - [Criar e editar vídeo](#criar-e-editar-video) (22)
-- [Design, apresentações e imagens](#design-apresentacoes-e-imagens) (11)
+- [Design, apresentações e imagens](#design-apresentacoes-e-imagens) (12)
 - [Deixar o design feito com IA mais bonito](#deixar-o-design-feito-com-ia-mais-bonito) (12)
 - [Organizar o dia a dia](#organizar-o-dia-a-dia) (11)
 - [Finanças, viagem e currículo](#financas-viagem-e-curriculo) (5)
@@ -604,6 +605,25 @@ Skills oficiais do Remotion para o agente criar vídeo em React.
 
 
 ## Design, apresentações e imagens
+
+### Diagram Design
+
+`Skill` · comece por esta · [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)
+
+Skill que faz o agente desenhar diagramas com cara de revista: arquitetura, fluxo, sequência, quadrante, linha do tempo e mais 52 tipos, cada um num arquivo HTML que abre com dois cliques.
+
+**Alternativa a:** Mermaid e draw.io
+
+**Para que serve:**
+- Explicar um sistema ou um processo com um diagrama bonito sem abrir ferramenta de desenho
+- Fazer diagramas com as cores e fontes da sua marca, copiadas do seu site
+- Redesenhar diagramas feitos no draw.io, Mermaid ou Excalidraw e exportar em PNG
+
+**Como começar:** No Claude Code: `/plugin marketplace add cathrynlavery/diagram-design` e depois `/plugin install diagram-design@diagram-design`. Em outros agentes: `npx skills add cathrynlavery/diagram-design`.
+
+**Nível:** Médio · **Precisa de:** Claude Code, Terminal · **Licença:** MIT · **Estrelas:** 77k · **Último push:** 01/12/2026 · **Situação:** Ativo
+
+> **Atenção:** Funciona também no Codex, Cursor e Copilot. Não tem servidor nem coleta de dados; o diagrama só busca as fontes no Google Fonts quando é aberto. Só instale pelo repositório oficial: há cópias com o mesmo nome.
 
 ### ComfyUI
 
