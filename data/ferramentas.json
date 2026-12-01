@@ -2659,5 +2659,363 @@
     "imagem": "https://opengraph.githubassets.com/231c4b191ae0f4ae64fd7de2bfab1754ff1ae180c9cbcecf4805345b3a8252dd/cathrynlavery/diagram-design",
     "primeiro_passo": "No Claude Code: `/plugin marketplace add cathrynlavery/diagram-design` e depois `/plugin install diagram-design@diagram-design`. Em outros agentes: `npx skills add cathrynlavery/diagram-design`.",
     "testado": false
+  },
+  {
+    "nome": "last30days",
+    "repo": "mvanhorn/last30days-skill",
+    "url": "https://github.com/mvanhorn/last30days-skill",
+    "tipo": "skill",
+    "categoria": "doc",
+    "destaque": "alta",
+    "o_que_faz": "Skill que pesquisa o que as pessoas falaram de um tema nos últimos 30 dias no Reddit, X, YouTube, Hacker News e outros, e devolve um resumo com o que mais repercutiu.",
+    "para_que_serve": [
+      "Chegar numa reunião sabendo o que a pessoa ou a empresa andou fazendo e dizendo no último mês",
+      "Descobrir o que a comunidade está achando de uma ferramenta antes de adotar",
+      "Acompanhar um assunto que muda toda semana, como IA"
+    ],
+    "alternativa_a": null,
+    "precisa": [
+      "Claude Code",
+      "Terminal"
+    ],
+    "atencao": "Reddit, Hacker News e GitHub funcionam sem configurar nada; X, YouTube e TikTok pedem um passo a mais no assistente de configuração. Ele oferece pesquisar com a sua conta logada do Reddit: só aceite se quiser.",
+    "atencao_forte": false,
+    "licenca": "MIT",
+    "licenca_alerta": false,
+    "estrelas": "79k",
+    "ultimo_push": "01/12/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/5524ff15f43adf61cee0402d2448551ec198d30ee84092e6f0d35ba35943b323/mvanhorn/last30days-skill",
+    "primeiro_passo": "No Claude Code: `/plugin marketplace add mvanhorn/last30days-skill` e depois `/plugin install last30days`. Para usar: `/last30days <tema>`.",
+    "testado": false
+  },
+  {
+    "nome": "Plannotator",
+    "repo": "backnotprop/plannotator",
+    "url": "https://github.com/backnotprop/plannotator",
+    "tipo": "plugin",
+    "categoria": "agent",
+    "destaque": "alta",
+    "o_que_faz": "Abre no navegador o plano, o documento ou o código que o agente fez, para você marcar trechos, comentar e mandar o retorno de volta para ele.",
+    "para_que_serve": [
+      "Revisar o plano do Claude Code antes de ele sair programando",
+      "Comentar linha a linha as mudanças de código, como numa revisão de PR",
+      "Acompanhar vários agentes trabalhando sem perder decisão importante"
+    ],
+    "alternativa_a": null,
+    "precisa": [
+      "Claude Code",
+      "Terminal"
+    ],
+    "atencao": "Funciona também com Codex, Copilot CLI, Gemini CLI e outros. Roda local no navegador; o recurso de compartilhar gera link com o conteúdo, então cuidado ao compartilhar código da empresa.",
+    "atencao_forte": false,
+    "licenca": "Apache-2.0",
+    "licenca_alerta": false,
+    "estrelas": "16k",
+    "ultimo_push": "01/12/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/3c68770163167538892ed9b3237dc92369ec9f795f061b1a95a2eed6fbd58629/backnotprop/plannotator",
+    "primeiro_passo": "No Claude Code: `/plugin marketplace add backnotprop/plannotator` e instale o plugin `plannotator`. Depois é só pedir um plano ao agente.",
+    "testado": false
+  },
+  {
+    "nome": "Modern Web Guidance",
+    "repo": "GoogleChrome/modern-web-guidance",
+    "url": "https://github.com/GoogleChrome/modern-web-guidance",
+    "tipo": "skill",
+    "categoria": "apps",
+    "destaque": "alta",
+    "o_que_faz": "Skill oficial mantida pelas equipes do Chrome, Edge, Firefox e MDN que ensina o agente a usar os recursos atuais da web em vez de código antigo e pesado.",
+    "para_que_serve": [
+      "Fazer o agente usar CSS e HTML modernos em animação, layout e formulário",
+      "Deixar o site mais leve e mais acessível sem biblioteca extra",
+      "Achar no seu projeto o código antigo que já tem substituto nativo no navegador"
+    ],
+    "alternativa_a": null,
+    "precisa": [
+      "Claude Code",
+      "Terminal"
+    ],
+    "atencao": "Precisa do Node.js 22 ou mais novo. Dá para testar sem instalar: `npx modern-web-guidance@latest search \"animar um modal\"`.",
+    "atencao_forte": false,
+    "licenca": "Apache-2.0",
+    "licenca_alerta": false,
+    "estrelas": "28k",
+    "ultimo_push": "30/11/2026",
+    "situacao": "Oficial",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/80df7f4a8d88abaeda4186d24c74e1fdb5bbeee83d299b98c208878af07f09a0/GoogleChrome/modern-web-guidance",
+    "primeiro_passo": "No terminal: `npx modern-web-guidance@latest install` e siga o assistente.",
+    "testado": false
+  },
+  {
+    "nome": "video-shotcraft",
+    "repo": "Vincentwei1021/video-shotcraft",
+    "url": "https://github.com/Vincentwei1021/video-shotcraft",
+    "tipo": "skill",
+    "categoria": "video",
+    "destaque": "media",
+    "o_que_faz": "Skill para o Claude Code ou o Codex fazer um vídeo promocional do seu produto: captura as suas telas de verdade, escolhe os movimentos de câmera, monta o roteiro e entrega um MP4 que você ainda pode editar.",
+    "para_que_serve": [
+      "Fazer o vídeo de lançamento de um produto ou de uma funcionalidade",
+      "Transformar prints do sistema em vídeo com movimento e trilha",
+      "Ter mais de 100 movimentos prontos para escolher, sem saber edição"
+    ],
+    "alternativa_a": null,
+    "precisa": [
+      "Claude Code",
+      "Terminal"
+    ],
+    "atencao": "Usa o Remotion para gerar o vídeo, que é pago para empresas com mais de 3 funcionários. O README tem links patrocinados de provedores de IA; nenhum é obrigatório.",
+    "atencao_forte": false,
+    "licenca": "Apache-2.0",
+    "licenca_alerta": false,
+    "estrelas": "24k",
+    "ultimo_push": "29/11/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/8edb6666c4aa5e4c11966d3def9276aec72cff358532bdc66bcc8055cadec085/Vincentwei1021/video-shotcraft",
+    "primeiro_passo": "Peça ao Claude Code: \"instale a skill https://github.com/Vincentwei1021/video-shotcraft e faça um vídeo promocional do meu produto\".",
+    "testado": false
+  },
+  {
+    "nome": "CLI-Anything",
+    "repo": "HKUDS/CLI-Anything",
+    "url": "https://github.com/HKUDS/CLI-Anything",
+    "tipo": "terminal",
+    "categoria": "agent",
+    "destaque": "media",
+    "o_que_faz": "Transforma programas comuns, como editores de imagem, de áudio e de documento, em comandos de terminal que um agente de IA consegue usar sozinho.",
+    "para_que_serve": [
+      "Deixar o agente operar um programa que não tem integração com IA",
+      "Instalar de uma vez comandos prontos feitos pela comunidade para dezenas de programas",
+      "Automatizar tarefas repetidas em programas de desktop"
+    ],
+    "alternativa_a": null,
+    "precisa": [
+      "Terminal",
+      "Programar"
+    ],
+    "atencao": "É mais útil para quem já mexe com terminal. Os comandos da comunidade são feitos por terceiros: confira o que cada um faz antes de instalar.",
+    "atencao_forte": false,
+    "licenca": "Apache-2.0",
+    "licenca_alerta": false,
+    "estrelas": "69k",
+    "ultimo_push": "20/11/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/72817d9918bc53d4f6a83f092ce9f518aaff321f41de4a91b197bf8b2fcb08a4/HKUDS/CLI-Anything",
+    "primeiro_passo": "No terminal: `pip install cli-anything-hub` e depois `cli-hub install <programa>`. A lista está em hkuds.github.io/CLI-Anything.",
+    "testado": false
+  },
+  {
+    "nome": "Open Code Review",
+    "repo": "alibaba/open-code-review",
+    "url": "https://github.com/alibaba/open-code-review",
+    "tipo": "skill",
+    "categoria": "apps",
+    "destaque": "media",
+    "o_que_faz": "Ferramenta de revisão de código do Alibaba: mistura verificações automáticas com um agente de IA para apontar erros e problemas de segurança antes de o código subir.",
+    "para_que_serve": [
+      "Revisar as próprias mudanças antes de abrir um PR",
+      "Ter uma segunda opinião sobre código gerado por IA",
+      "Padronizar revisão de código num time pequeno"
+    ],
+    "alternativa_a": null,
+    "precisa": [
+      "Claude Code",
+      "Terminal"
+    ],
+    "atencao": "Precisa do Git 2.41 ou mais novo. A skill instala sozinha o comando `ocr` se faltar; prefira instalar antes, com `npm install -g @alibaba-group/open-code-review`.",
+    "atencao_forte": false,
+    "licenca": "Apache-2.0",
+    "licenca_alerta": false,
+    "estrelas": "58k",
+    "ultimo_push": "01/12/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/c8f5678810f1cfbe27a32e3f347347af23fbc18fd68860698834ff2ee213ab14/alibaba/open-code-review",
+    "primeiro_passo": "Na pasta do projeto: `npx skills add alibaba/open-code-review` e escolha as skills e o seu agente no instalador.",
+    "testado": false
+  },
+  {
+    "nome": "Codex Security",
+    "repo": "openai/codex-security",
+    "url": "https://github.com/openai/codex-security",
+    "tipo": "terminal",
+    "categoria": "apps",
+    "destaque": "media",
+    "o_que_faz": "Ferramenta oficial da OpenAI que procura falhas de segurança no seu código, confirma se elas são reais e propõe a correção.",
+    "para_que_serve": [
+      "Fazer uma varredura de segurança antes de publicar um app",
+      "Investigar uma falha apontada por outro scanner",
+      "Pedir a correção de uma vulnerabilidade já com a prova de que ela existe"
+    ],
+    "alternativa_a": null,
+    "precisa": [
+      "Codex",
+      "Terminal"
+    ],
+    "atencao": "Feita para o Codex: o seu código é analisado pela OpenAI. Tem a opção de publicar relatórios na nuvem da OpenAI; não use em código de empresa sem autorização.",
+    "atencao_forte": false,
+    "licenca": "Apache-2.0",
+    "licenca_alerta": false,
+    "estrelas": "15k",
+    "ultimo_push": "01/12/2026",
+    "situacao": "Oficial",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/d038df16c3cff44f17f72819b2d2f0bd407f2772d30a4481c38e2bed69b28080/openai/codex-security",
+    "primeiro_passo": "Abra o repositório no Codex com o plugin Codex Security ligado e peça uma varredura. Pelo terminal, siga o \"Quick start\" do README (Node.js 22+ e Python 3.10+).",
+    "testado": false
+  },
+  {
+    "nome": "MoneyPrinterTurbo",
+    "repo": "harry0703/MoneyPrinterTurbo",
+    "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+    "tipo": "app",
+    "categoria": "video",
+    "destaque": "media",
+    "o_que_faz": "Gera vídeos curtos a partir de um tema: escreve o roteiro, narra, busca imagens, coloca legenda e música e entrega o vídeo pronto, inclusive vários de uma vez.",
+    "para_que_serve": [
+      "Produzir vídeos curtos para Reels, Shorts e TikTok em quantidade",
+      "Testar formatos de vídeo sem gravar nada",
+      "Fazer vídeos explicativos simples a partir de um texto"
+    ],
+    "alternativa_a": null,
+    "precisa": [
+      "Chave de API paga",
+      "Terminal"
+    ],
+    "atencao": "O nome é marketing, não promessa de renda. Precisa de chave de uma IA para o roteiro. O README é quase todo em chinês e tem vários links de afiliado de provedores.",
+    "atencao_forte": false,
+    "licenca": "MIT",
+    "licenca_alerta": false,
+    "estrelas": "147k",
+    "ultimo_push": "01/12/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/016460081a9c915dd56955d16ed8ee1ceda1c56654dffec2321e85a354d18e64/harry0703/MoneyPrinterTurbo",
+    "primeiro_passo": "Siga a instalação do README (Docker ou Python) e abra a tela no navegador; cadastre a chave da IA nas configurações.",
+    "testado": false
+  },
+  {
+    "nome": "Univer",
+    "repo": "dream-num/univer",
+    "url": "https://github.com/dream-num/univer",
+    "tipo": "lib",
+    "categoria": "apps",
+    "destaque": "baixa",
+    "o_que_faz": "Kit para colocar planilha com fórmulas e filtros e editor de documentos dentro do seu próprio app, com espaço para ligar agentes de IA.",
+    "para_que_serve": [
+      "Ter uma planilha completa dentro de um sistema sem mandar a pessoa para o Excel",
+      "Deixar um agente de IA editar planilhas e documentos do seu app",
+      "Montar um \"Office\" próprio para um produto"
+    ],
+    "alternativa_a": "Planilhas embutidas pagas",
+    "precisa": [
+      "Programar"
+    ],
+    "atencao": "Só a planilha e os documentos são abertos. Apresentações e outras partes são comerciais e saem com marca d'água no teste.",
+    "atencao_forte": false,
+    "licenca": "Apache-2.0",
+    "licenca_alerta": false,
+    "estrelas": "32k",
+    "ultimo_push": "01/12/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/5b2653ab79f36aef34947f20b4bef3f6565dbeb5e12cca8e1bfac7b983826ff5/dream-num/univer",
+    "primeiro_passo": "Siga o \"Quick start\" do README para colocar um editor de planilha numa página com poucas linhas de código.",
+    "testado": false
+  },
+  {
+    "nome": "ThinkRail",
+    "repo": "JetBrains/thinkrail",
+    "url": "https://github.com/JetBrains/thinkrail",
+    "tipo": "app",
+    "categoria": "apps",
+    "destaque": "media",
+    "o_que_faz": "Editor de código da JetBrains montado em volta de um agente de IA que aprende o seu projeto; cada tarefa roda num espaço isolado, então vários agentes trabalham ao mesmo tempo sem mexer no código original.",
+    "para_que_serve": [
+      "Pôr vários agentes trabalhando em paralelo em tarefas diferentes",
+      "Usar modelos rodando no seu computador pelo Ollama",
+      "Ver as mudanças do agente aparecendo no código enquanto ele trabalha"
+    ],
+    "alternativa_a": "Cursor",
+    "precisa": [
+      "Instalar e usar"
+    ],
+    "atencao": "É novo e o suporte a extensões ainda está chegando. O catálogo de extensões da comunidade não é revisado pela JetBrains.",
+    "atencao_forte": false,
+    "licenca": "Apache-2.0",
+    "licenca_alerta": false,
+    "estrelas": "8,5k",
+    "ultimo_push": "01/12/2026",
+    "situacao": "Novo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/dd4a086e7629224ecbac231ac07b241c1cfcb98f3b6921ba9e7e125224980422/JetBrains/thinkrail",
+    "primeiro_passo": "Baixe o instalador em thinkrail.ai e abra a pasta do seu projeto.",
+    "testado": false
+  },
+  {
+    "nome": "OpenBot",
+    "repo": "CopilotKit/OpenBot",
+    "url": "https://github.com/CopilotKit/OpenBot",
+    "tipo": "app",
+    "categoria": "agent",
+    "destaque": "media",
+    "o_que_faz": "Assistente de IA para o time que você hospeda: um \"colega de trabalho\" com IA que se liga às suas ferramentas, com o modelo de IA que você escolher.",
+    "para_que_serve": [
+      "Ter um assistente de IA interno sem depender de um produto fechado",
+      "Ligar a IA às ferramentas do time pelo MCP",
+      "Começar no seu notebook e depois levar para o servidor da empresa"
+    ],
+    "alternativa_a": "ChatGPT Enterprise",
+    "precisa": [
+      "Instalar e usar",
+      "Chave de API paga"
+    ],
+    "atencao": "O app de Mac e Windows já vem pronto, mas roda o servidor via Docker por baixo. Precisa de chave de um modelo (OpenAI, Claude, Gemini ou um local).",
+    "atencao_forte": false,
+    "licenca": "MIT",
+    "licenca_alerta": false,
+    "estrelas": "14k",
+    "ultimo_push": "01/12/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/bb752c44e706ef88fc7cf860678d4ec1693e1924760344640e724f7f43db4d7c/CopilotKit/OpenBot",
+    "primeiro_passo": "Baixe o app para Mac ou Windows no README e configure o modelo de IA na primeira abertura.",
+    "testado": false
+  },
+  {
+    "nome": "MiniMind",
+    "repo": "jingyaogong/minimind",
+    "url": "https://github.com/jingyaogong/minimind",
+    "tipo": "modelo",
+    "categoria": "apps",
+    "destaque": "baixa",
+    "o_que_faz": "Projeto para treinar do zero um modelo de IA pequeno, de 64 milhões de parâmetros, em cerca de duas horas, com todo o código aberto para estudar.",
+    "para_que_serve": [
+      "Entender na prática como um modelo de linguagem é feito",
+      "Estudar cada etapa: dados, treino, ajuste fino",
+      "Ter um modelo minúsculo para experimentar"
+    ],
+    "alternativa_a": null,
+    "precisa": [
+      "GPU",
+      "Programar"
+    ],
+    "atencao": "É para aprender, não para usar no dia a dia: o modelo é muito menor que os comerciais. O treino de 2 horas é numa placa de vídeo dedicada; README principal em chinês.",
+    "atencao_forte": false,
+    "licenca": "Apache-2.0",
+    "licenca_alerta": false,
+    "estrelas": "74k",
+    "ultimo_push": "26/11/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/9bce4ceaabd5b747fd2da5362135676a2f847da916aa4974a6589a273f5e82af/jingyaogong/minimind",
+    "primeiro_passo": "Clone o repositório, rode `pip install -r requirements.txt` e comece baixando o modelo pronto para testar antes de treinar.",
+    "testado": false
   }
 ]

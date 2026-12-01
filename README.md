@@ -1,6 +1,6 @@
 # Prateleira de Repositórios
 
-Repositórios de IA de código aberto, separados pelo que você quer fazer. São 93 até agora. Cada um diz o que faz, o que precisa para rodar, quanto custa e qual produto conhecido ele substitui.
+Repositórios de IA de código aberto, separados pelo que você quer fazer. São 105 até agora. Cada um diz o que faz, o que precisa para rodar, quanto custa e qual produto conhecido ele substitui.
 
 **Versão com filtros:** https://www.productweekly.com.br/prateleira
 
@@ -39,7 +39,10 @@ Antes de instalar, verifique este repositório: <link do repositório>. Leia o R
 - [Humanizer](#humanizer): Skill que reescreve texto gerado por IA para soar como uma pessoa escreveu, sem mudar o que ele diz.
 - [Hyperframes](#hyperframes): Transforma HTML em vídeo.
 - [Impeccable](#impeccable): Vocabulário de design para o agente.
+- [last30days](#last30days): Skill que pesquisa o que as pessoas falaram de um tema nos últimos 30 dias no Reddit, X, YouTube, Hacker News e outros, e devolve um resumo com o que mais repercutiu.
 - [MarkItDown](#markitdown): Converte PDF, Word, Excel, PowerPoint e HTML em Markdown, que é o formato que o agente lê melhor.
+- [Modern Web Guidance](#modern-web-guidance): Skill oficial mantida pelas equipes do Chrome, Edge, Firefox e MDN que ensina o agente a usar os recursos atuais da web em vez de código antigo e pesado.
+- [Plannotator](#plannotator): Abre no navegador o plano, o documento ou o código que o agente fez, para você marcar trechos, comentar e mandar o retorno de volta para ele.
 - [Postiz](#postiz): Agenda e publica posts em várias redes (Instagram, LinkedIn, TikTok, YouTube e outras), com um agente de IA que ajuda a criar e programar.
 - [Superpowers](#superpowers): Método completo de desenvolvimento para o agente.
 - [video-use](#video-use): Skill do Claude Code que edita vídeo conversando.
@@ -49,16 +52,16 @@ Antes de instalar, verifique este repositório: <link do repositório>. Leia o R
 
 ## O que você quer fazer?
 
-- [Ler, pesquisar e escrever](#ler-pesquisar-e-escrever) (5)
+- [Ler, pesquisar e escrever](#ler-pesquisar-e-escrever) (6)
 - [Transcrever e trabalhar com voz](#transcrever-e-trabalhar-com-voz) (6)
-- [Criar e editar vídeo](#criar-e-editar-video) (22)
+- [Criar e editar vídeo](#criar-e-editar-video) (24)
 - [Design, apresentações e imagens](#design-apresentacoes-e-imagens) (12)
 - [Deixar o design feito com IA mais bonito](#deixar-o-design-feito-com-ia-mais-bonito) (12)
 - [Organizar o dia a dia](#organizar-o-dia-a-dia) (11)
 - [Finanças, viagem e currículo](#financas-viagem-e-curriculo) (5)
-- [Agentes e automação](#agentes-e-automacao) (13)
+- [Agentes e automação](#agentes-e-automacao) (16)
 - [Cursos, área de membros e comunidade](#cursos-area-de-membros-e-comunidade) (1)
-- [Construir apps e interfaces](#construir-apps-e-interfaces) (6)
+- [Construir apps e interfaces](#construir-apps-e-interfaces) (12)
 
 ## Ler, pesquisar e escrever
 
@@ -95,6 +98,23 @@ Skill que reescreve texto gerado por IA para soar como uma pessoa escreveu, sem 
 **Nível:** Médio · **Precisa de:** Claude Code · **Licença:** MIT · **Estrelas:** 66k · **Último push:** 28/10/2026 · **Situação:** Ativo
 
 > **Atenção:** O objetivo é ler melhor, não enganar detector de IA: os próprios autores dizem que os detectores ainda marcam a maior parte.
+
+### last30days
+
+`Skill` · comece por esta · [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
+
+Skill que pesquisa o que as pessoas falaram de um tema nos últimos 30 dias no Reddit, X, YouTube, Hacker News e outros, e devolve um resumo com o que mais repercutiu.
+
+**Para que serve:**
+- Chegar numa reunião sabendo o que a pessoa ou a empresa andou fazendo e dizendo no último mês
+- Descobrir o que a comunidade está achando de uma ferramenta antes de adotar
+- Acompanhar um assunto que muda toda semana, como IA
+
+**Como começar:** No Claude Code: `/plugin marketplace add mvanhorn/last30days-skill` e depois `/plugin install last30days`. Para usar: `/last30days <tema>`.
+
+**Nível:** Médio · **Precisa de:** Claude Code, Terminal · **Licença:** MIT · **Estrelas:** 79k · **Último push:** 01/12/2026 · **Situação:** Ativo
+
+> **Atenção:** Reddit, Hacker News e GitHub funcionam sem configurar nada; X, YouTube e TikTok pedem um passo a mais no assistente de configuração. Ele oferece pesquisar com a sua conta logada do Reddit: só aceite se quiser.
 
 ### MarkItDown
 
@@ -432,6 +452,23 @@ Caixa de estilos de filme feitos em código: 99 estilos prontos, cada um com um 
 
 > **Atenção:** Código MIT; os textos dos estilos são CC BY-NC, mas liberados para fazer os próprios filmes, inclusive pagos. Não pode revender os estilos.
 
+### MoneyPrinterTurbo
+
+`App` · [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)
+
+Gera vídeos curtos a partir de um tema: escreve o roteiro, narra, busca imagens, coloca legenda e música e entrega o vídeo pronto, inclusive vários de uma vez.
+
+**Para que serve:**
+- Produzir vídeos curtos para Reels, Shorts e TikTok em quantidade
+- Testar formatos de vídeo sem gravar nada
+- Fazer vídeos explicativos simples a partir de um texto
+
+**Como começar:** Siga a instalação do README (Docker ou Python) e abra a tela no navegador; cadastre a chave da IA nas configurações.
+
+**Nível:** Médio · **Precisa de:** Chave de API paga, Terminal · **Licença:** MIT · **Estrelas:** 147k · **Último push:** 01/12/2026 · **Situação:** Ativo
+
+> **Atenção:** O nome é marketing, não promessa de renda. Precisa de chave de uma IA para o roteiro. O README é quase todo em chinês e tem vários links de afiliado de provedores.
+
 ### MoviePy
 
 `Biblioteca` · [Zulko/moviepy](https://github.com/Zulko/moviepy)
@@ -510,6 +547,23 @@ Teleprompter gratuito para Mac, iPhone e iPad que acompanha a sua voz: destaca c
 **Nível:** Fácil · **Precisa de:** Instalar e usar · **Licença:** MIT · **Estrelas:** 4,5k · **Último push:** 30/11/2026 · **Situação:** Ativo
 
 > **Atenção:** Só Mac, iPhone e iPad.
+
+### video-shotcraft
+
+`Skill` · [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)
+
+Skill para o Claude Code ou o Codex fazer um vídeo promocional do seu produto: captura as suas telas de verdade, escolhe os movimentos de câmera, monta o roteiro e entrega um MP4 que você ainda pode editar.
+
+**Para que serve:**
+- Fazer o vídeo de lançamento de um produto ou de uma funcionalidade
+- Transformar prints do sistema em vídeo com movimento e trilha
+- Ter mais de 100 movimentos prontos para escolher, sem saber edição
+
+**Como começar:** Peça ao Claude Code: "instale a skill https://github.com/Vincentwei1021/video-shotcraft e faça um vídeo promocional do meu produto".
+
+**Nível:** Médio · **Precisa de:** Claude Code, Terminal · **Licença:** Apache-2.0 · **Estrelas:** 24k · **Último push:** 29/11/2026 · **Situação:** Ativo
+
+> **Atenção:** Usa o Remotion para gerar o vídeo, que é pago para empresas com mais de 3 funcionários. O README tem links patrocinados de provedores de IA; nenhum é obrigatório.
 
 ### freefield
 
@@ -1341,6 +1395,40 @@ Trava de segurança que roda antes de cada comando do agente e bloqueia o que é
 
 > **Atenção:** Precisa de Node 22+. É uma rede de proteção, não substitui backup nem revisar o que o agente faz.
 
+### Plannotator
+
+`Plugin` · comece por esta · [backnotprop/plannotator](https://github.com/backnotprop/plannotator)
+
+Abre no navegador o plano, o documento ou o código que o agente fez, para você marcar trechos, comentar e mandar o retorno de volta para ele.
+
+**Para que serve:**
+- Revisar o plano do Claude Code antes de ele sair programando
+- Comentar linha a linha as mudanças de código, como numa revisão de PR
+- Acompanhar vários agentes trabalhando sem perder decisão importante
+
+**Como começar:** No Claude Code: `/plugin marketplace add backnotprop/plannotator` e instale o plugin `plannotator`. Depois é só pedir um plano ao agente.
+
+**Nível:** Médio · **Precisa de:** Claude Code, Terminal · **Licença:** Apache-2.0 · **Estrelas:** 16k · **Último push:** 01/12/2026 · **Situação:** Ativo
+
+> **Atenção:** Funciona também com Codex, Copilot CLI, Gemini CLI e outros. Roda local no navegador; o recurso de compartilhar gera link com o conteúdo, então cuidado ao compartilhar código da empresa.
+
+### CLI-Anything
+
+`Terminal` · [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+
+Transforma programas comuns, como editores de imagem, de áudio e de documento, em comandos de terminal que um agente de IA consegue usar sozinho.
+
+**Para que serve:**
+- Deixar o agente operar um programa que não tem integração com IA
+- Instalar de uma vez comandos prontos feitos pela comunidade para dezenas de programas
+- Automatizar tarefas repetidas em programas de desktop
+
+**Como começar:** No terminal: `pip install cli-anything-hub` e depois `cli-hub install <programa>`. A lista está em hkuds.github.io/CLI-Anything.
+
+**Nível:** Avançado · **Precisa de:** Terminal, Programar · **Licença:** Apache-2.0 · **Estrelas:** 69k · **Último push:** 20/11/2026 · **Situação:** Ativo
+
+> **Atenção:** É mais útil para quem já mexe com terminal. Os comandos da comunidade são feitos por terceiros: confira o que cada um faz antes de instalar.
+
 ### Deskcomm CRM
 
 `App` · [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM)
@@ -1431,6 +1519,25 @@ Plataforma de chat e agentes com vários modelos de IA, que você mesmo hospeda.
 **Nível:** Avançado · **Precisa de:** Docker ou servidor, Chave de API paga · **Licença:** Licença própria · **Estrelas:** 84k · **Último push:** 03/11/2026 · **Situação:** Ativo
 
 > **Atenção:** Licença própria: confirmar as condições antes de qualquer uso comercial.
+
+### OpenBot
+
+`App` · [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)
+
+Assistente de IA para o time que você hospeda: um "colega de trabalho" com IA que se liga às suas ferramentas, com o modelo de IA que você escolher.
+
+**Alternativa a:** ChatGPT Enterprise
+
+**Para que serve:**
+- Ter um assistente de IA interno sem depender de um produto fechado
+- Ligar a IA às ferramentas do time pelo MCP
+- Começar no seu notebook e depois levar para o servidor da empresa
+
+**Como começar:** Baixe o app para Mac ou Windows no README e configure o modelo de IA na primeira abertura.
+
+**Nível:** Fácil · **Precisa de:** Instalar e usar, Chave de API paga · **Licença:** MIT · **Estrelas:** 14k · **Último push:** 01/12/2026 · **Situação:** Ativo
+
+> **Atenção:** O app de Mac e Windows já vem pronto, mas roda o servidor via Docker por baixo. Precisa de chave de um modelo (OpenAI, Claude, Gemini ou um local).
 
 ### OpenWork
 
@@ -1557,6 +1664,23 @@ Plataforma de código aberto para montar a sua área de membros e vender cursos 
 
 ## Construir apps e interfaces
 
+### Modern Web Guidance
+
+`Skill` · comece por esta · [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance)
+
+Skill oficial mantida pelas equipes do Chrome, Edge, Firefox e MDN que ensina o agente a usar os recursos atuais da web em vez de código antigo e pesado.
+
+**Para que serve:**
+- Fazer o agente usar CSS e HTML modernos em animação, layout e formulário
+- Deixar o site mais leve e mais acessível sem biblioteca extra
+- Achar no seu projeto o código antigo que já tem substituto nativo no navegador
+
+**Como começar:** No terminal: `npx modern-web-guidance@latest install` e siga o assistente.
+
+**Nível:** Médio · **Precisa de:** Claude Code, Terminal · **Licença:** Apache-2.0 · **Estrelas:** 28k · **Último push:** 30/11/2026 · **Situação:** Oficial
+
+> **Atenção:** Precisa do Node.js 22 ou mais novo. Dá para testar sem instalar: `npx modern-web-guidance@latest search "animar um modal"`.
+
 ### Superpowers
 
 `Skill` · comece por esta · **testado pelo PW** · [obra/superpowers](https://github.com/obra/superpowers)
@@ -1573,6 +1697,59 @@ Método completo de desenvolvimento para o agente: antes de escrever código, el
 **Nível:** Médio · **Precisa de:** Claude Code · **Licença:** MIT · **Estrelas:** 327k · **Último push:** 24/11/2026 · **Situação:** Ativo
 
 > **Atenção:** As skills disparam sozinhas. Em tarefa pequena, o processo (perguntas, plano, testes) pode parecer demais. O README tem uma seção sobre a telemetria do "visual companion".
+
+### Codex Security
+
+`Terminal` · [openai/codex-security](https://github.com/openai/codex-security)
+
+Ferramenta oficial da OpenAI que procura falhas de segurança no seu código, confirma se elas são reais e propõe a correção.
+
+**Para que serve:**
+- Fazer uma varredura de segurança antes de publicar um app
+- Investigar uma falha apontada por outro scanner
+- Pedir a correção de uma vulnerabilidade já com a prova de que ela existe
+
+**Como começar:** Abra o repositório no Codex com o plugin Codex Security ligado e peça uma varredura. Pelo terminal, siga o "Quick start" do README (Node.js 22+ e Python 3.10+).
+
+**Nível:** Médio · **Precisa de:** Codex, Terminal · **Licença:** Apache-2.0 · **Estrelas:** 15k · **Último push:** 01/12/2026 · **Situação:** Oficial
+
+> **Atenção:** Feita para o Codex: o seu código é analisado pela OpenAI. Tem a opção de publicar relatórios na nuvem da OpenAI; não use em código de empresa sem autorização.
+
+### Open Code Review
+
+`Skill` · [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
+
+Ferramenta de revisão de código do Alibaba: mistura verificações automáticas com um agente de IA para apontar erros e problemas de segurança antes de o código subir.
+
+**Para que serve:**
+- Revisar as próprias mudanças antes de abrir um PR
+- Ter uma segunda opinião sobre código gerado por IA
+- Padronizar revisão de código num time pequeno
+
+**Como começar:** Na pasta do projeto: `npx skills add alibaba/open-code-review` e escolha as skills e o seu agente no instalador.
+
+**Nível:** Médio · **Precisa de:** Claude Code, Terminal · **Licença:** Apache-2.0 · **Estrelas:** 58k · **Último push:** 01/12/2026 · **Situação:** Ativo
+
+> **Atenção:** Precisa do Git 2.41 ou mais novo. A skill instala sozinha o comando `ocr` se faltar; prefira instalar antes, com `npm install -g @alibaba-group/open-code-review`.
+
+### ThinkRail
+
+`App` · [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail)
+
+Editor de código da JetBrains montado em volta de um agente de IA que aprende o seu projeto; cada tarefa roda num espaço isolado, então vários agentes trabalham ao mesmo tempo sem mexer no código original.
+
+**Alternativa a:** Cursor
+
+**Para que serve:**
+- Pôr vários agentes trabalhando em paralelo em tarefas diferentes
+- Usar modelos rodando no seu computador pelo Ollama
+- Ver as mudanças do agente aparecendo no código enquanto ele trabalha
+
+**Como começar:** Baixe o instalador em thinkrail.ai e abra a pasta do seu projeto.
+
+**Nível:** Fácil · **Precisa de:** Instalar e usar · **Licença:** Apache-2.0 · **Estrelas:** 8,5k · **Último push:** 01/12/2026 · **Situação:** Novo
+
+> **Atenção:** É novo e o suporte a extensões ainda está chegando. O catálogo de extensões da comunidade não é revisado pela JetBrains.
 
 ### BAMA
 
@@ -1617,6 +1794,23 @@ Da Expo: escreve o app uma vez e ele roda nativo na web, no Mac, no iPhone e no 
 
 > **Atenção:** Projeto de nov/2026, da mesma equipe do Expo.
 
+### MiniMind
+
+`Modelo` · [jingyaogong/minimind](https://github.com/jingyaogong/minimind)
+
+Projeto para treinar do zero um modelo de IA pequeno, de 64 milhões de parâmetros, em cerca de duas horas, com todo o código aberto para estudar.
+
+**Para que serve:**
+- Entender na prática como um modelo de linguagem é feito
+- Estudar cada etapa: dados, treino, ajuste fino
+- Ter um modelo minúsculo para experimentar
+
+**Como começar:** Clone o repositório, rode `pip install -r requirements.txt` e comece baixando o modelo pronto para testar antes de treinar.
+
+**Nível:** Avançado · **Precisa de:** GPU, Programar · **Licença:** Apache-2.0 · **Estrelas:** 74k · **Último push:** 26/11/2026 · **Situação:** Ativo
+
+> **Atenção:** É para aprender, não para usar no dia a dia: o modelo é muito menor que os comerciais. O treino de 2 horas é numa placa de vídeo dedicada; README principal em chinês.
+
 ### ThreeUI
 
 `Componentes` · [MengTo/threeui](https://github.com/MengTo/threeui)
@@ -1631,6 +1825,25 @@ Catálogo de componentes 3D e interativos para sites, com o código pronto para 
 **Nível:** Avançado · **Precisa de:** Programar · **Licença:** MIT · **Estrelas:** 7,2k · **Último push:** 03/09/2026 · **Situação:** Ativo
 
 > **Atenção:** Edição aberta de um produto pago: os componentes Pro ficam de fora.
+
+### Univer
+
+`Biblioteca` · [dream-num/univer](https://github.com/dream-num/univer)
+
+Kit para colocar planilha com fórmulas e filtros e editor de documentos dentro do seu próprio app, com espaço para ligar agentes de IA.
+
+**Alternativa a:** Planilhas embutidas pagas
+
+**Para que serve:**
+- Ter uma planilha completa dentro de um sistema sem mandar a pessoa para o Excel
+- Deixar um agente de IA editar planilhas e documentos do seu app
+- Montar um "Office" próprio para um produto
+
+**Como começar:** Siga o "Quick start" do README para colocar um editor de planilha numa página com poucas linhas de código.
+
+**Nível:** Avançado · **Precisa de:** Programar · **Licença:** Apache-2.0 · **Estrelas:** 32k · **Último push:** 01/12/2026 · **Situação:** Ativo
+
+> **Atenção:** Só a planilha e os documentos são abertos. Apresentações e outras partes são comerciais e saem com marca d'água no teste.
 
 ### Web Artifacts Builder
 
