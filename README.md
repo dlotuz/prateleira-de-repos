@@ -1,6 +1,6 @@
 # Prateleira de Repositórios
 
-Repositórios de IA de código aberto, separados pelo que você quer fazer. São 91 até agora. Cada um diz o que faz, o que precisa para rodar, quanto custa e qual produto conhecido ele substitui.
+Repositórios de IA de código aberto, separados pelo que você quer fazer. São 92 até agora. Cada um diz o que faz, o que precisa para rodar, quanto custa e qual produto conhecido ele substitui.
 
 **Versão com filtros:** https://www.productweekly.com.br/prateleira
 
@@ -54,7 +54,7 @@ Antes de instalar, verifique este repositório: <link do repositório>. Leia o R
 - [Design, apresentações e imagens](#design-apresentacoes-e-imagens) (11)
 - [Deixar o design feito com IA mais bonito](#deixar-o-design-feito-com-ia-mais-bonito) (12)
 - [Organizar o dia a dia](#organizar-o-dia-a-dia) (11)
-- [Finanças, viagem e currículo](#financas-viagem-e-curriculo) (4)
+- [Finanças, viagem e currículo](#financas-viagem-e-curriculo) (5)
 - [Agentes e automação](#agentes-e-automacao) (13)
 - [Cursos, área de membros e comunidade](#cursos-area-de-membros-e-comunidade) (1)
 - [Construir apps e interfaces](#construir-apps-e-interfaces) (6)
@@ -1192,6 +1192,25 @@ Grava tudo o que passa na tela, em arquivo pequeno, e deixa buscar depois pelo t
 
 
 ## Finanças, viagem e currículo
+
+### ezBookkeeping
+
+`App` · [mayswind/ezbookkeeping](https://github.com/mayswind/ezbookkeeping)
+
+App de finanças pessoais que roda no seu próprio computador ou servidor: lançamentos, contas, categorias e gráficos, com versão para celular e leitura de comprovante por IA.
+
+**Alternativa a:** Mobills e Organizze
+
+**Para que serve:**
+- Controlar gastos sem entregar seus dados bancários a um app de terceiros
+- Importar o extrato do banco em OFX ou CSV em vez de digitar tudo
+- Lançar um gasto tirando foto do comprovante
+
+**Como começar:** Teste na demo aberta (ezbookkeeping-demo.mayswind.net). Para instalar: `docker run -p8080:8080 mayswind/ezbookkeeping` e abra http://localhost:8080. Em português do Brasil.
+
+**Nível:** Avançado · **Precisa de:** Docker ou servidor · **Licença:** MIT · **Estrelas:** 6,2k · **Último push:** 01/12/2026 · **Situação:** Ativo
+
+> **Atenção:** Cada pessoa tem o seu login e os seus dados: não tem conta compartilhada de casal ou família (o pedido está aberto no repositório). Não importa fatura em PDF. Para não perder dados, rode com volume persistente.
 
 ### Reactive Resume
 

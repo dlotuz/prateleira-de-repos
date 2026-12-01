@@ -2600,5 +2600,34 @@
     "imagem": "https://opengraph.githubassets.com/f871927141567da9d6782dc0c77dd46113b8599d610687beaa3bfc959b168b9a/Nearcyan/vibecraft",
     "primeiro_passo": "No terminal: `npx vibecraft setup` e depois `npx vibecraft`. Abra http://localhost:4003 e use o Claude Code normalmente.",
     "testado": false
+  },
+  {
+    "nome": "ezBookkeeping",
+    "repo": "mayswind/ezbookkeeping",
+    "url": "https://github.com/mayswind/ezbookkeeping",
+    "tipo": "app",
+    "categoria": "vida",
+    "destaque": "media",
+    "o_que_faz": "App de finanças pessoais que roda no seu próprio computador ou servidor: lançamentos, contas, categorias e gráficos, com versão para celular e leitura de comprovante por IA.",
+    "para_que_serve": [
+      "Controlar gastos sem entregar seus dados bancários a um app de terceiros",
+      "Importar o extrato do banco em OFX ou CSV em vez de digitar tudo",
+      "Lançar um gasto tirando foto do comprovante"
+    ],
+    "alternativa_a": "Mobills e Organizze",
+    "precisa": [
+      "Docker ou servidor"
+    ],
+    "atencao": "Cada pessoa tem o seu login e os seus dados: não tem conta compartilhada de casal ou família (o pedido está aberto no repositório). Não importa fatura em PDF. Para não perder dados, rode com volume persistente.",
+    "atencao_forte": false,
+    "licenca": "MIT",
+    "licenca_alerta": false,
+    "estrelas": "6,2k",
+    "ultimo_push": "01/12/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://repository-images.githubusercontent.com/304836585/41e0a531-1111-4287-966e-fe423b337ac0",
+    "primeiro_passo": "Teste na demo aberta (ezbookkeeping-demo.mayswind.net). Para instalar: `docker run -p8080:8080 mayswind/ezbookkeeping` e abra http://localhost:8080. Em português do Brasil.",
+    "testado": false
   }
 ]
