@@ -1,6 +1,6 @@
 # Prateleira de Repositórios
 
-Repositórios de IA de código aberto, separados pelo que você quer fazer. São 77 até agora. Cada um diz o que faz, o que precisa para rodar, quanto custa e qual produto conhecido ele substitui.
+Repositórios de IA de código aberto, separados pelo que você quer fazer. São 91 até agora. Cada um diz o que faz, o que precisa para rodar, quanto custa e qual produto conhecido ele substitui.
 
 **Versão com filtros:** https://www.productweekly.com.br/prateleira
 
@@ -25,9 +25,12 @@ Antes de instalar, verifique este repositório: <link do repositório>. Leia o R
 
 ## Comece por aqui
 
+- [Agent Browser](#agent-browser): Navegador feito para agentes de IA, da Vercel.
 - [anarlog](#anarlog): Anotador de reuniões no estilo do Granola, que roda no computador.
+- [Claude Code Safety Net](#claude-code-safety-net): Trava de segurança que roda antes de cada comando do agente e bloqueia o que é destrutivo, como apagar pastas, desfazer trabalho no Git ou ler arquivos de senha.
 - [claude-video (/watch)](#claude-video-watch): Dá ao Claude a capacidade de assistir um vídeo.
 - [Emil Kowalski Skills](#emil-kowalski-skills): 19 skills de design engineering do Emil Kowalski (ex-Vercel e Linear) para animação e acabamento de interface: escolhem a curva e a duração certas, revisam animações, coordenam o que se mexe junto e testam a tela com dados extremos.
+- [FFmpeg Skill](#ffmpeg-skill): Dá ao agente de código um editor de vídeo local.
 - [Firecrawl](#firecrawl): Lê sites inteiros e devolve o conteúdo limpo, em Markdown ou JSON, pronto para um agente usar.
 - [Frontend Design](#frontend-design): Skill oficial da Anthropic que faz o agente agir como diretor de design.
 - [GSAP Skills](#gsap-skills): Skills oficiais do GSAP, a biblioteca de animação usada em sites como os da Apple: ensinam o agente a usar direito animação de entrada e saída, linha do tempo e efeito que acompanha a rolagem da página.
@@ -47,12 +50,12 @@ Antes de instalar, verifique este repositório: <link do repositório>. Leia o R
 
 - [Ler, pesquisar e escrever](#ler-pesquisar-e-escrever) (5)
 - [Transcrever e trabalhar com voz](#transcrever-e-trabalhar-com-voz) (6)
-- [Criar e editar vídeo](#criar-e-editar-video) (19)
-- [Design, apresentações e imagens](#design-apresentacoes-e-imagens) (10)
+- [Criar e editar vídeo](#criar-e-editar-video) (22)
+- [Design, apresentações e imagens](#design-apresentacoes-e-imagens) (11)
 - [Deixar o design feito com IA mais bonito](#deixar-o-design-feito-com-ia-mais-bonito) (12)
-- [Organizar o dia a dia](#organizar-o-dia-a-dia) (8)
+- [Organizar o dia a dia](#organizar-o-dia-a-dia) (11)
 - [Finanças, viagem e currículo](#financas-viagem-e-curriculo) (4)
-- [Agentes e automação](#agentes-e-automacao) (6)
+- [Agentes e automação](#agentes-e-automacao) (13)
 - [Cursos, área de membros e comunidade](#cursos-area-de-membros-e-comunidade) (1)
 - [Construir apps e interfaces](#construir-apps-e-interfaces) (6)
 
@@ -262,6 +265,23 @@ Dá ao Claude a capacidade de assistir um vídeo: baixa, extrai quadros com hor�
 
 > **Atenção:** Funciona sem chave de API, usando a legenda do vídeo e quadros da tela. Precisa de Python 3.10 ou mais novo, ffmpeg, yt-dlp e, para o YouTube, o Deno. Para ler texto pequeno na tela, peça um trecho curto em resolução maior.
 
+### FFmpeg Skill
+
+`Skill` · comece por esta · [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
+
+Dá ao agente de código um editor de vídeo local: 42 ferramentas do FFmpeg para cortar, legendar, reenquadrar, ajustar volume e exportar no formato de cada rede.
+
+**Para que serve:**
+- Pedir em português "corta do minuto 2 ao 5 e põe legenda"
+- Transformar um vídeo horizontal em vertical para Reels e Shorts
+- Padronizar volume e formato de vários vídeos de uma vez
+
+**Como começar:** No terminal: `npx ffmpeg-skill setup`. Depois, peça a edição ao agente apontando o arquivo de vídeo.
+
+**Nível:** Médio · **Precisa de:** Claude Code, Terminal · **Licença:** MIT · **Estrelas:** 13k · **Último push:** 01/12/2026 · **Situação:** Ativo
+
+> **Atenção:** O instalador coloca a skill em todos os agentes que achar e instala o FFmpeg pelo Homebrew se faltar. Precisa de Node 16+ e Python 3.10+.
+
 ### Hyperframes
 
 `Terminal` · comece por esta · **testado pelo PW** · [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
@@ -307,6 +327,25 @@ Corta sozinho os silêncios e as pausas de um vídeo gravado.
 **Como começar:** No terminal: `pip install auto-editor` e depois `auto-editor gravacao.mp4`.
 
 **Nível:** Médio · **Precisa de:** Terminal · **Licença:** Domínio público · **Estrelas:** 5,8k · **Último push:** 05/11/2026 · **Situação:** Ativo
+
+### BridgeClip
+
+`App` · [bridge-mind/bridgeclip](https://github.com/bridge-mind/bridgeclip)
+
+App de computador que pega um vídeo longo (arquivo, YouTube ou Twitch), acha os melhores momentos e corta sozinho em clipes verticais legendados.
+
+**Alternativa a:** Opus Clip
+
+**Para que serve:**
+- Transformar uma live ou um podcast em cortes para Reels, Shorts e TikTok
+- Revisar e ajustar os cortes sugeridos antes de exportar
+- Legendar os clipes automaticamente
+
+**Como começar:** Baixe o app na página de Releases do repositório, cole a chave do OpenRouter no primeiro acesso e adicione um vídeo.
+
+**Nível:** Fácil · **Precisa de:** Instalar e usar, Chave de API paga · **Licença:** MIT · **Estrelas:** 483 · **Último push:** 01/10/2026 · **Situação:** Novo
+
+> **Atenção:** Precisa de chave do OpenRouter com crédito: cada vídeo processado tem custo.
 
 ### Cap
 
@@ -452,6 +491,25 @@ Kit para fazer vídeos verticais narrados (TikTok, Shorts, Reels) com o agente: 
 
 > **Atenção:** Usa o Remotion, que é grátis para pessoa física. Projeto de nov/2026.
 
+### Textream
+
+`App` · [f/textream](https://github.com/f/textream)
+
+Teleprompter gratuito para Mac, iPhone e iPad que acompanha a sua voz: destaca cada palavra que você fala e pausa quando você para.
+
+**Alternativa a:** teleprompters pagos
+
+**Para que serve:**
+- Gravar vídeo ou aula olhando para a câmera sem decorar o texto
+- Apresentar em reunião com o roteiro numa janelinha no topo da tela
+- Gravar no iPhone com o texto perto da câmera
+
+**Como começar:** Baixe grátis na App Store (Mac, iPhone e iPad) ou o .dmg na página de Releases do GitHub.
+
+**Nível:** Fácil · **Precisa de:** Instalar e usar · **Licença:** MIT · **Estrelas:** 4,5k · **Último push:** 30/11/2026 · **Situação:** Ativo
+
+> **Atenção:** Só Mac, iPhone e iPad.
+
 ### freefield
 
 `App` · [neuregex/freefield](https://github.com/neuregex/freefield)
@@ -583,6 +641,23 @@ Canvas de design em que pessoas e agentes de IA desenham juntos, ao vivo. O Clau
 **Nível:** Avançado · **Precisa de:** Docker ou servidor · **Licença:** AGPL-3.0 · **Estrelas:** 1,7k · **Último push:** 04/11/2026 · **Situação:** Ativo
 
 > **Atenção:** Projeto novo (ago/2026) e AGPL. Faz quase o mesmo que o Design do Claude: vale se você precisa de um canvas hospedado por você ou de um agente que não seja o Claude.
+
+### Excalidraw MCP
+
+`MCP` · [excalidraw/excalidraw-mcp](https://github.com/excalidraw/excalidraw-mcp)
+
+Conector oficial do Excalidraw: o Claude desenha diagramas e fluxos à mão livre ao vivo, e você continua editando no mesmo quadro.
+
+**Para que serve:**
+- Pedir um fluxograma ou arquitetura e ajustar à mão depois
+- Rascunhar uma tela ou um processo numa conversa
+- Explicar uma ideia com desenho em vez de texto
+
+**Como começar:** No Claude, adicione um conector personalizado com o endereço `https://mcp.excalidraw.com`.
+
+**Nível:** Fácil · **Precisa de:** Instalar e usar · **Licença:** Sem licença · **Estrelas:** 5,7k · **Último push:** 24/03/2026 · **Situação:** Ativo
+
+> **Atenção:** O repositório não declara licença. Funciona em apps que aceitam MCP Apps (Claude, ChatGPT, VS Code).
 
 ### FigCraft
 
@@ -1008,6 +1083,42 @@ Plugin do Claude Code que mostra o que está acontecendo: uso de contexto, ferra
 
 **Nível:** Médio · **Precisa de:** Claude Code · **Licença:** MIT · **Estrelas:** 29k · **Último push:** 10/11/2026 · **Situação:** Ativo
 
+### Open SEO
+
+`App` · [every-app/open-seo](https://github.com/every-app/open-seo)
+
+Ferramenta de SEO aberta: pesquisa de palavra-chave, análise de concorrente e de links, pagando só pelas consultas que fizer, sem assinatura.
+
+**Alternativa a:** Semrush e Ahrefs
+
+**Para que serve:**
+- Descobrir por quais palavras o seu site ou o do concorrente aparece no Google
+- Planejar conteúdo com base em busca real
+- Deixar o agente fazer a análise de SEO pelas skills prontas
+
+**Como começar:** Sem instrução específica. Passe o link para a sua IA (Claude Code, Codex…) e peça para ela instalar: `https://github.com/every-app/open-seo`
+
+**Nível:** Avançado · **Precisa de:** Chave de API paga, Docker ou servidor · **Licença:** MIT · **Estrelas:** 29k · **Último push:** 30/11/2026 · **Situação:** Ativo
+
+> **Atenção:** Os dados vêm da DataForSEO, paga por consulta (chave sua). Hospedado por você roda na Cloudflare no plano de US$ 5/mês; a versão pronta deles custa US$ 10/mês.
+
+### PasteGuard
+
+`App` · [sgasser/pasteguard](https://github.com/sgasser/pasteguard)
+
+Filtro de privacidade que fica entre você e a IA: troca nomes, e-mails, documentos e senhas por marcadores antes de o texto sair do computador, e devolve os dados reais na resposta.
+
+**Para que serve:**
+- Colar texto com dados de cliente no ChatGPT ou no Claude sem expor ninguém
+- Proteger o que agentes de código mandam para a API
+- Atender regra de LGPD ao usar IA no trabalho
+
+**Como começar:** No terminal: `docker run --rm -p 3000:3000 ghcr.io/sgasser/pasteguard:latest` e aponte o app ou agente para `http://localhost:3000` no lugar do endereço da IA.
+
+**Nível:** Avançado · **Precisa de:** Docker ou servidor · **Licença:** Apache-2.0 · **Estrelas:** 847 · **Último push:** 30/11/2026 · **Situação:** Novo
+
+> **Atenção:** A extensão de navegador (ChatGPT, Claude, Gemini) ainda é experimental. Projeto pequeno: teste com dados falsos antes de confiar.
+
 ### airhand
 
 `App` · [sqlpxc/airhand](https://github.com/sqlpxc/airhand)
@@ -1042,6 +1153,25 @@ Gestão de projetos aberta, alternativa ao Jira, Linear e ClickUp: tarefas, spri
 **Nível:** Avançado · **Precisa de:** Docker ou servidor · **Licença:** AGPL-3.0 · **Estrelas:** 63k · **Último push:** 17/11/2026 · **Situação:** Ativo
 
 > **Atenção:** AGPL. Para projeto pessoal, um quadro simples pode bastar.
+
+### Taskosaur
+
+`App` · [Taskosaur/Taskosaur](https://github.com/Taskosaur/Taskosaur)
+
+Gestão de projetos com IA na conversa: você pede em texto e ela cria, organiza e executa as tarefas, além do quadro, sprints e relatórios de sempre.
+
+**Alternativa a:** Jira e Asana
+
+**Para que serve:**
+- Criar e distribuir tarefas pedindo em linguagem natural
+- Ter quadro kanban e sprints no seu servidor
+- Testar gestão de projetos com IA sem pagar por usuário
+
+**Como começar:** No terminal: clone o repositório, `cp .env.example .env` e `docker compose -f docker-compose.dev.yml up`. A chave de IA entra nas configurações do app.
+
+**Nível:** Avançado · **Precisa de:** Docker ou servidor, Chave de API paga · **Licença:** Licença própria · **Estrelas:** 635 · **Último push:** 01/12/2026 · **Situação:** Novo
+
+> **Atenção:** Licença BSL: uso próprio liberado, mas não pode virar serviço concorrente. Projeto pequeno; para algo mais maduro, veja o Plane.
 
 ### Windrecorder
 
@@ -1138,6 +1268,97 @@ Planejador de viagem completo, hospedado por você: roteiro no mapa editado em t
 
 ## Agentes e automação
 
+### Agent Browser
+
+`Terminal` · comece por esta · [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)
+
+Navegador feito para agentes de IA, da Vercel: o agente abre sites, lê a página como uma lista de elementos e clica, preenche e navega por você.
+
+**Para que serve:**
+- Deixar o agente testar o seu site ou app clicando de verdade
+- Automatizar tarefas repetitivas em sites que não têm API
+- Conferir um fluxo (cadastro, compra) depois de cada mudança
+
+**Como começar:** No terminal: `npm install -g agent-browser` e depois `agent-browser install`, que baixa o navegador.
+
+**Nível:** Médio · **Precisa de:** Terminal · **Licença:** Apache-2.0 · **Estrelas:** 55k · **Último push:** 01/12/2026 · **Situação:** Ativo
+
+> **Atenção:** Ele age em sites reais: não deixe o agente entrar logado em conta de banco ou de trabalho sem acompanhar.
+
+### Claude Code Safety Net
+
+`Plugin` · comece por esta · [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net)
+
+Trava de segurança que roda antes de cada comando do agente e bloqueia o que é destrutivo, como apagar pastas, desfazer trabalho no Git ou ler arquivos de senha.
+
+**Para que serve:**
+- Deixar o agente trabalhar mais solto sem medo de um "rm -rf" errado
+- Proteger arquivos de credencial (.env, chaves) da leitura do agente
+- Ter a mesma proteção no Claude Code, Codex, Cursor e outros
+
+**Como começar:** No terminal: `npx -y cc-safety-net@latest install` e confira com `npx -y cc-safety-net@latest doctor`.
+
+**Nível:** Médio · **Precisa de:** Claude Code, Terminal · **Licença:** MIT · **Estrelas:** 2,1k · **Último push:** 01/12/2026 · **Situação:** Ativo
+
+> **Atenção:** Precisa de Node 22+. É uma rede de proteção, não substitui backup nem revisar o que o agente faz.
+
+### Deskcomm CRM
+
+`App` · [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM)
+
+CRM brasileiro com agentes de IA que atendem e vendem pelo WhatsApp, rodando no seu próprio servidor, com instalador em português passo a passo.
+
+**Alternativa a:** Kommo, Octadesk e Intercom
+
+**Para que serve:**
+- Atender e qualificar clientes no WhatsApp com um agente de IA
+- Organizar o funil de vendas de quem vende por conversa
+- Ter um CRM com dados no seu servidor, pensando em LGPD
+
+**Como começar:** Na sua VPS: `git clone https://github.com/melgarafael/DeskcommCRM.git`, `cd DeskcommCRM` e `bash hostgator-setup-kit/install.sh`. O instalador pergunta o resto.
+
+**Nível:** Avançado · **Precisa de:** Docker ou servidor, Chave de API paga · **Licença:** MIT · **Estrelas:** 5,6k · **Último push:** 01/12/2026 · **Situação:** Ativo
+
+> **Atenção:** Precisa de uma VPS, conta no Supabase e chave de IA (OpenRouter, Anthropic ou OpenAI). WhatsApp por API não oficial (WAHA): risco de bloqueio do número.
+
+### Dify
+
+`App` · [langgenius/dify](https://github.com/langgenius/dify)
+
+Plataforma para montar aplicações de IA arrastando blocos: agentes, fluxos e chat que responde com base nos seus documentos, com vários modelos.
+
+**Alternativa a:** GPTs personalizados do ChatGPT e Coze
+
+**Para que serve:**
+- Criar um assistente que responde com base nos documentos da empresa
+- Montar um fluxo de IA (ler, resumir, classificar) sem programar
+- Testar o mesmo pedido em modelos diferentes
+
+**Como começar:** No terminal, dentro da pasta do projeto: `cd docker`, `cp .env.example .env` e `docker compose up -d`. O README explica a chave que precisa ir no `.env` antes.
+
+**Nível:** Avançado · **Precisa de:** Docker ou servidor, Chave de API paga · **Licença:** Licença própria · **Estrelas:** 162k · **Último push:** 01/12/2026 · **Situação:** Ativo
+
+> **Atenção:** Licença Apache modificada: uso interno é livre, mas oferecer como serviço para vários clientes exige licença comercial, e não pode tirar a marca Dify. Pede no mínimo 2 núcleos e 4 GB de RAM.
+
+### Emdash
+
+`App` · [generalaction/emdash](https://github.com/generalaction/emdash)
+
+App de computador para rodar vários agentes de código ao mesmo tempo (Claude Code, Codex e outros), cada um isolado na sua própria cópia do projeto, sem um atropelar o outro.
+
+**Alternativa a:** vários terminais do Claude Code abertos ao mesmo tempo
+
+**Para que serve:**
+- Mandar um agente corrigir um bug enquanto outro faz uma tela nova
+- Comparar a solução de dois agentes para o mesmo pedido
+- Revisar o que cada agente mudou e abrir o pull request pelo app
+
+**Como começar:** No Mac: `brew install --cask emdash`. Windows e Linux têm instalador na página de Releases.
+
+**Nível:** Médio · **Precisa de:** Instalar e usar, Claude Code · **Licença:** Apache-2.0 · **Estrelas:** 6,3k · **Último push:** 01/12/2026 · **Situação:** Ativo
+
+> **Atenção:** Cada agente gasta o seu próprio limite ou crédito: rodar vários em paralelo consome mais rápido.
+
 ### gstack
 
 `Skill` · [garrytan/gstack](https://github.com/garrytan/gstack)
@@ -1171,6 +1392,25 @@ Plataforma de chat e agentes com vários modelos de IA, que você mesmo hospeda.
 **Nível:** Avançado · **Precisa de:** Docker ou servidor, Chave de API paga · **Licença:** Licença própria · **Estrelas:** 84k · **Último push:** 03/11/2026 · **Situação:** Ativo
 
 > **Atenção:** Licença própria: confirmar as condições antes de qualquer uso comercial.
+
+### OpenWork
+
+`App` · [different-ai/openwork](https://github.com/different-ai/openwork)
+
+Alternativa aberta ao Claude Cowork: agentes que trabalham nos arquivos do seu computador, com skills, conectores e mais de 50 modelos à escolha.
+
+**Alternativa a:** Claude Cowork
+
+**Para que serve:**
+- Pedir a um agente que organize, leia e escreva arquivos de uma pasta
+- Usar o mesmo jeito de trabalhar do Cowork com outros modelos
+- Reunir skills e conectores num lugar só
+
+**Como começar:** Peça para a sua IA: `Install OpenWork on my computer, set up my first workspace, and open it ready to use. Follow the steps in https://openworklabs.com/start.md`
+
+**Nível:** Fácil · **Precisa de:** Instalar e usar, Chave de API paga · **Licença:** Mista · **Estrelas:** 25k · **Último push:** 01/12/2026 · **Situação:** Ativo
+
+> **Atenção:** Licença mista: a maior parte é aberta, mas a pasta `ee/` tem licença comercial própria. O agente mexe nos seus arquivos: comece por uma pasta de teste.
 
 ### Flowise
 
@@ -1236,6 +1476,22 @@ Agente que escreve e roda código sozinho, num ambiente isolado.
 **Como começar:** Sem instrução específica. Passe o link para a sua IA (Claude Code, Codex…) e peça para ela instalar: `https://github.com/OpenHands/OpenHands` Roda em Docker e pede a chave do modelo que você usa.
 
 **Nível:** Avançado · **Precisa de:** Docker ou servidor, Chave de API paga · **Licença:** MIT · **Estrelas:** 93k · **Último push:** 03/11/2026 · **Situação:** Ativo
+
+### Vibecraft
+
+`App` · [Nearcyan/vibecraft](https://github.com/Nearcyan/vibecraft)
+
+Mostra o Claude Code trabalhando como um personagem numa oficina 3D no navegador: cada ferramenta que ele usa vira uma estação (ler é a estante, escrever é a mesa).
+
+**Para que serve:**
+- Acompanhar de um jeito visual o que o agente está fazendo
+- Mostrar como funciona um agente de código numa aula ou demo
+
+**Como começar:** No terminal: `npx vibecraft setup` e depois `npx vibecraft`. Abra http://localhost:4003 e use o Claude Code normalmente.
+
+**Nível:** Médio · **Precisa de:** Claude Code, Terminal · **Licença:** MIT · **Estrelas:** 1,5k · **Último push:** 18/01/2026 · **Situação:** Parado
+
+> **Atenção:** Mais curiosidade que ferramenta de trabalho. Sem atualização desde jan/2026.
 
 
 ## Cursos, área de membros e comunidade
@@ -1383,4 +1639,4 @@ Conhece uma ferramenta de IA de código aberto que resolve um problema real? [Ab
 
 O conteúdo desta lista está sob [CC BY 4.0](LICENSE): pode copiar e adaptar, dando o crédito. Cada ferramenta tem a sua própria licença, indicada no item.
 
-Estrelas e data do último push conferidos no GitHub. Lista gerada em 27/11/2026.
+Estrelas e data do último push conferidos no GitHub. Lista gerada em 01/12/2026.

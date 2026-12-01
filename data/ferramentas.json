@@ -2185,5 +2185,420 @@
     "imagem": "https://opengraph.githubassets.com/a419d745948393bf0d9e8c9de30586734653185096e5b25588d1a06b09cefc96/img2threejs/img2threejs",
     "primeiro_passo": "No terminal: `npx --yes img2threejs@latest install` e confira com `npx --yes img2threejs@latest doctor`. Depois, mande a foto do objeto para o agente e peça a recriação em Three.js.",
     "testado": false
+  },
+  {
+    "nome": "Agent Browser",
+    "repo": "vercel-labs/agent-browser",
+    "url": "https://github.com/vercel-labs/agent-browser",
+    "tipo": "terminal",
+    "categoria": "agent",
+    "destaque": "alta",
+    "o_que_faz": "Navegador feito para agentes de IA, da Vercel: o agente abre sites, lê a página como uma lista de elementos e clica, preenche e navega por você.",
+    "para_que_serve": [
+      "Deixar o agente testar o seu site ou app clicando de verdade",
+      "Automatizar tarefas repetitivas em sites que não têm API",
+      "Conferir um fluxo (cadastro, compra) depois de cada mudança"
+    ],
+    "alternativa_a": null,
+    "precisa": [
+      "Terminal"
+    ],
+    "atencao": "Ele age em sites reais: não deixe o agente entrar logado em conta de banco ou de trabalho sem acompanhar.",
+    "atencao_forte": false,
+    "licenca": "Apache-2.0",
+    "licenca_alerta": false,
+    "estrelas": "55k",
+    "ultimo_push": "01/12/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/31dfdf26672a3c38edb18c3f63fd8f34c806f5823b9dc911fc674afc4ff73821/vercel-labs/agent-browser",
+    "primeiro_passo": "No terminal: `npm install -g agent-browser` e depois `agent-browser install`, que baixa o navegador.",
+    "testado": false
+  },
+  {
+    "nome": "Dify",
+    "repo": "langgenius/dify",
+    "url": "https://github.com/langgenius/dify",
+    "tipo": "app",
+    "categoria": "agent",
+    "destaque": "media",
+    "o_que_faz": "Plataforma para montar aplicações de IA arrastando blocos: agentes, fluxos e chat que responde com base nos seus documentos, com vários modelos.",
+    "para_que_serve": [
+      "Criar um assistente que responde com base nos documentos da empresa",
+      "Montar um fluxo de IA (ler, resumir, classificar) sem programar",
+      "Testar o mesmo pedido em modelos diferentes"
+    ],
+    "alternativa_a": "GPTs personalizados do ChatGPT e Coze",
+    "precisa": [
+      "Docker ou servidor",
+      "Chave de API paga"
+    ],
+    "atencao": "Licença Apache modificada: uso interno é livre, mas oferecer como serviço para vários clientes exige licença comercial, e não pode tirar a marca Dify. Pede no mínimo 2 núcleos e 4 GB de RAM.",
+    "atencao_forte": false,
+    "licenca": "Licença própria",
+    "licenca_alerta": true,
+    "estrelas": "162k",
+    "ultimo_push": "01/12/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://repository-images.githubusercontent.com/626805178/6616f28b-ae4c-44e6-8b4c-e3c3396315e9",
+    "primeiro_passo": "No terminal, dentro da pasta do projeto: `cd docker`, `cp .env.example .env` e `docker compose up -d`. O README explica a chave que precisa ir no `.env` antes.",
+    "testado": false
+  },
+  {
+    "nome": "OpenWork",
+    "repo": "different-ai/openwork",
+    "url": "https://github.com/different-ai/openwork",
+    "tipo": "app",
+    "categoria": "agent",
+    "destaque": "media",
+    "o_que_faz": "Alternativa aberta ao Claude Cowork: agentes que trabalham nos arquivos do seu computador, com skills, conectores e mais de 50 modelos à escolha.",
+    "para_que_serve": [
+      "Pedir a um agente que organize, leia e escreva arquivos de uma pasta",
+      "Usar o mesmo jeito de trabalhar do Cowork com outros modelos",
+      "Reunir skills e conectores num lugar só"
+    ],
+    "alternativa_a": "Claude Cowork",
+    "precisa": [
+      "Instalar e usar",
+      "Chave de API paga"
+    ],
+    "atencao": "Licença mista: a maior parte é aberta, mas a pasta `ee/` tem licença comercial própria. O agente mexe nos seus arquivos: comece por uma pasta de teste.",
+    "atencao_forte": false,
+    "licenca": "Mista",
+    "licenca_alerta": true,
+    "estrelas": "25k",
+    "ultimo_push": "01/12/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/8d5307f3de935784af9b52bc50b83afa63eaee6ca02f11f3c166f9a060f90d5d/different-ai/openwork",
+    "primeiro_passo": "Peça para a sua IA: `Install OpenWork on my computer, set up my first workspace, and open it ready to use. Follow the steps in https://openworklabs.com/start.md`",
+    "testado": false
+  },
+  {
+    "nome": "Open SEO",
+    "repo": "every-app/open-seo",
+    "url": "https://github.com/every-app/open-seo",
+    "tipo": "app",
+    "categoria": "prod",
+    "destaque": "media",
+    "o_que_faz": "Ferramenta de SEO aberta: pesquisa de palavra-chave, análise de concorrente e de links, pagando só pelas consultas que fizer, sem assinatura.",
+    "para_que_serve": [
+      "Descobrir por quais palavras o seu site ou o do concorrente aparece no Google",
+      "Planejar conteúdo com base em busca real",
+      "Deixar o agente fazer a análise de SEO pelas skills prontas"
+    ],
+    "alternativa_a": "Semrush e Ahrefs",
+    "precisa": [
+      "Chave de API paga",
+      "Docker ou servidor"
+    ],
+    "atencao": "Os dados vêm da DataForSEO, paga por consulta (chave sua). Hospedado por você roda na Cloudflare no plano de US$ 5/mês; a versão pronta deles custa US$ 10/mês.",
+    "atencao_forte": false,
+    "licenca": "MIT",
+    "licenca_alerta": false,
+    "estrelas": "29k",
+    "ultimo_push": "30/11/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/b997794c68a6c12ed6912b454ba2d5d8abaf7e64608a85cf22aada9ce5727199/every-app/open-seo",
+    "primeiro_passo": "Sem instrução específica. Passe o link para a sua IA (Claude Code, Codex…) e peça para ela instalar: `https://github.com/every-app/open-seo`",
+    "testado": false
+  },
+  {
+    "nome": "FFmpeg Skill",
+    "repo": "kajisho5/ffmpeg-skill",
+    "url": "https://github.com/kajisho5/ffmpeg-skill",
+    "tipo": "skill",
+    "categoria": "video",
+    "destaque": "alta",
+    "o_que_faz": "Dá ao agente de código um editor de vídeo local: 42 ferramentas do FFmpeg para cortar, legendar, reenquadrar, ajustar volume e exportar no formato de cada rede.",
+    "para_que_serve": [
+      "Pedir em português \"corta do minuto 2 ao 5 e põe legenda\"",
+      "Transformar um vídeo horizontal em vertical para Reels e Shorts",
+      "Padronizar volume e formato de vários vídeos de uma vez"
+    ],
+    "alternativa_a": null,
+    "precisa": [
+      "Claude Code",
+      "Terminal"
+    ],
+    "atencao": "O instalador coloca a skill em todos os agentes que achar e instala o FFmpeg pelo Homebrew se faltar. Precisa de Node 16+ e Python 3.10+.",
+    "atencao_forte": false,
+    "licenca": "MIT",
+    "licenca_alerta": false,
+    "estrelas": "13k",
+    "ultimo_push": "01/12/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://repository-images.githubusercontent.com/1356077516/f66b5343-33ba-4d7f-b3cc-72c5eab733f0",
+    "primeiro_passo": "No terminal: `npx ffmpeg-skill setup`. Depois, peça a edição ao agente apontando o arquivo de vídeo.",
+    "testado": false
+  },
+  {
+    "nome": "Excalidraw MCP",
+    "repo": "excalidraw/excalidraw-mcp",
+    "url": "https://github.com/excalidraw/excalidraw-mcp",
+    "tipo": "mcp",
+    "categoria": "visual",
+    "destaque": "media",
+    "o_que_faz": "Conector oficial do Excalidraw: o Claude desenha diagramas e fluxos à mão livre ao vivo, e você continua editando no mesmo quadro.",
+    "para_que_serve": [
+      "Pedir um fluxograma ou arquitetura e ajustar à mão depois",
+      "Rascunhar uma tela ou um processo numa conversa",
+      "Explicar uma ideia com desenho em vez de texto"
+    ],
+    "alternativa_a": null,
+    "precisa": [
+      "Instalar e usar"
+    ],
+    "atencao": "O repositório não declara licença. Funciona em apps que aceitam MCP Apps (Claude, ChatGPT, VS Code).",
+    "atencao_forte": false,
+    "licenca": "Sem licença",
+    "licenca_alerta": true,
+    "estrelas": "5,7k",
+    "ultimo_push": "24/03/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/434b405b48cc1075cb788d358129da8a35c560174661eae7c76d4838441877ad/excalidraw/excalidraw-mcp",
+    "primeiro_passo": "No Claude, adicione um conector personalizado com o endereço `https://mcp.excalidraw.com`.",
+    "testado": false
+  },
+  {
+    "nome": "Emdash",
+    "repo": "generalaction/emdash",
+    "url": "https://github.com/generalaction/emdash",
+    "tipo": "app",
+    "categoria": "agent",
+    "destaque": "media",
+    "o_que_faz": "App de computador para rodar vários agentes de código ao mesmo tempo (Claude Code, Codex e outros), cada um isolado na sua própria cópia do projeto, sem um atropelar o outro.",
+    "para_que_serve": [
+      "Mandar um agente corrigir um bug enquanto outro faz uma tela nova",
+      "Comparar a solução de dois agentes para o mesmo pedido",
+      "Revisar o que cada agente mudou e abrir o pull request pelo app"
+    ],
+    "alternativa_a": "vários terminais do Claude Code abertos ao mesmo tempo",
+    "precisa": [
+      "Instalar e usar",
+      "Claude Code"
+    ],
+    "atencao": "Cada agente gasta o seu próprio limite ou crédito: rodar vários em paralelo consome mais rápido.",
+    "atencao_forte": false,
+    "licenca": "Apache-2.0",
+    "licenca_alerta": false,
+    "estrelas": "6,3k",
+    "ultimo_push": "01/12/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/f618f705c192ab22bdacf739992ba6a7fc924bab7d89228be8bac24f3013deee/generalaction/emdash",
+    "primeiro_passo": "No Mac: `brew install --cask emdash`. Windows e Linux têm instalador na página de Releases.",
+    "testado": false
+  },
+  {
+    "nome": "Claude Code Safety Net",
+    "repo": "kenryu42/cc-safety-net",
+    "url": "https://github.com/kenryu42/cc-safety-net",
+    "tipo": "plugin",
+    "categoria": "agent",
+    "destaque": "alta",
+    "o_que_faz": "Trava de segurança que roda antes de cada comando do agente e bloqueia o que é destrutivo, como apagar pastas, desfazer trabalho no Git ou ler arquivos de senha.",
+    "para_que_serve": [
+      "Deixar o agente trabalhar mais solto sem medo de um \"rm -rf\" errado",
+      "Proteger arquivos de credencial (.env, chaves) da leitura do agente",
+      "Ter a mesma proteção no Claude Code, Codex, Cursor e outros"
+    ],
+    "alternativa_a": null,
+    "precisa": [
+      "Claude Code",
+      "Terminal"
+    ],
+    "atencao": "Precisa de Node 22+. É uma rede de proteção, não substitui backup nem revisar o que o agente faz.",
+    "atencao_forte": false,
+    "licenca": "MIT",
+    "licenca_alerta": false,
+    "estrelas": "2,1k",
+    "ultimo_push": "01/12/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://repository-images.githubusercontent.com/1122873619/caee13ea-6e3f-466d-860f-559516ebc9f5",
+    "primeiro_passo": "No terminal: `npx -y cc-safety-net@latest install` e confira com `npx -y cc-safety-net@latest doctor`.",
+    "testado": false
+  },
+  {
+    "nome": "PasteGuard",
+    "repo": "sgasser/pasteguard",
+    "url": "https://github.com/sgasser/pasteguard",
+    "tipo": "app",
+    "categoria": "prod",
+    "destaque": "media",
+    "o_que_faz": "Filtro de privacidade que fica entre você e a IA: troca nomes, e-mails, documentos e senhas por marcadores antes de o texto sair do computador, e devolve os dados reais na resposta.",
+    "para_que_serve": [
+      "Colar texto com dados de cliente no ChatGPT ou no Claude sem expor ninguém",
+      "Proteger o que agentes de código mandam para a API",
+      "Atender regra de LGPD ao usar IA no trabalho"
+    ],
+    "alternativa_a": null,
+    "precisa": [
+      "Docker ou servidor"
+    ],
+    "atencao": "A extensão de navegador (ChatGPT, Claude, Gemini) ainda é experimental. Projeto pequeno: teste com dados falsos antes de confiar.",
+    "atencao_forte": false,
+    "licenca": "Apache-2.0",
+    "licenca_alerta": false,
+    "estrelas": "847",
+    "ultimo_push": "30/11/2026",
+    "situacao": "Novo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/c978ccf7ec5c1c9b4422171b4f33ddf2783995779021114ea4a56a4fb620311a/sgasser/pasteguard",
+    "primeiro_passo": "No terminal: `docker run --rm -p 3000:3000 ghcr.io/sgasser/pasteguard:latest` e aponte o app ou agente para `http://localhost:3000` no lugar do endereço da IA.",
+    "testado": false
+  },
+  {
+    "nome": "Deskcomm CRM",
+    "repo": "melgarafael/DeskcommCRM",
+    "url": "https://github.com/melgarafael/DeskcommCRM",
+    "tipo": "app",
+    "categoria": "agent",
+    "destaque": "media",
+    "o_que_faz": "CRM brasileiro com agentes de IA que atendem e vendem pelo WhatsApp, rodando no seu próprio servidor, com instalador em português passo a passo.",
+    "para_que_serve": [
+      "Atender e qualificar clientes no WhatsApp com um agente de IA",
+      "Organizar o funil de vendas de quem vende por conversa",
+      "Ter um CRM com dados no seu servidor, pensando em LGPD"
+    ],
+    "alternativa_a": "Kommo, Octadesk e Intercom",
+    "precisa": [
+      "Docker ou servidor",
+      "Chave de API paga"
+    ],
+    "atencao": "Precisa de uma VPS, conta no Supabase e chave de IA (OpenRouter, Anthropic ou OpenAI). WhatsApp por API não oficial (WAHA): risco de bloqueio do número.",
+    "atencao_forte": false,
+    "licenca": "MIT",
+    "licenca_alerta": false,
+    "estrelas": "5,6k",
+    "ultimo_push": "01/12/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://repository-images.githubusercontent.com/1223939135/976719c3-5d23-4dd9-a6b2-915229d2c325",
+    "primeiro_passo": "Na sua VPS: `git clone https://github.com/melgarafael/DeskcommCRM.git`, `cd DeskcommCRM` e `bash hostgator-setup-kit/install.sh`. O instalador pergunta o resto.",
+    "testado": false
+  },
+  {
+    "nome": "BridgeClip",
+    "repo": "bridge-mind/bridgeclip",
+    "url": "https://github.com/bridge-mind/bridgeclip",
+    "tipo": "app",
+    "categoria": "video",
+    "destaque": "media",
+    "o_que_faz": "App de computador que pega um vídeo longo (arquivo, YouTube ou Twitch), acha os melhores momentos e corta sozinho em clipes verticais legendados.",
+    "para_que_serve": [
+      "Transformar uma live ou um podcast em cortes para Reels, Shorts e TikTok",
+      "Revisar e ajustar os cortes sugeridos antes de exportar",
+      "Legendar os clipes automaticamente"
+    ],
+    "alternativa_a": "Opus Clip",
+    "precisa": [
+      "Instalar e usar",
+      "Chave de API paga"
+    ],
+    "atencao": "Precisa de chave do OpenRouter com crédito: cada vídeo processado tem custo.",
+    "atencao_forte": false,
+    "licenca": "MIT",
+    "licenca_alerta": false,
+    "estrelas": "483",
+    "ultimo_push": "01/10/2026",
+    "situacao": "Novo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/c99e42b5622766164d7f8b8f871cfaaf2c36300237bb60b4c23b616346acc405/bridge-mind/bridgeclip",
+    "primeiro_passo": "Baixe o app na página de Releases do repositório, cole a chave do OpenRouter no primeiro acesso e adicione um vídeo.",
+    "testado": false
+  },
+  {
+    "nome": "Taskosaur",
+    "repo": "Taskosaur/Taskosaur",
+    "url": "https://github.com/Taskosaur/Taskosaur",
+    "tipo": "app",
+    "categoria": "prod",
+    "destaque": "baixa",
+    "o_que_faz": "Gestão de projetos com IA na conversa: você pede em texto e ela cria, organiza e executa as tarefas, além do quadro, sprints e relatórios de sempre.",
+    "para_que_serve": [
+      "Criar e distribuir tarefas pedindo em linguagem natural",
+      "Ter quadro kanban e sprints no seu servidor",
+      "Testar gestão de projetos com IA sem pagar por usuário"
+    ],
+    "alternativa_a": "Jira e Asana",
+    "precisa": [
+      "Docker ou servidor",
+      "Chave de API paga"
+    ],
+    "atencao": "Licença BSL: uso próprio liberado, mas não pode virar serviço concorrente. Projeto pequeno; para algo mais maduro, veja o Plane.",
+    "atencao_forte": false,
+    "licenca": "Licença própria",
+    "licenca_alerta": true,
+    "estrelas": "635",
+    "ultimo_push": "01/12/2026",
+    "situacao": "Novo",
+    "situacao_alerta": false,
+    "imagem": "https://repository-images.githubusercontent.com/1028870440/5db0959a-d494-4099-93fd-7518f95d24a4",
+    "primeiro_passo": "No terminal: clone o repositório, `cp .env.example .env` e `docker compose -f docker-compose.dev.yml up`. A chave de IA entra nas configurações do app.",
+    "testado": false
+  },
+  {
+    "nome": "Textream",
+    "repo": "f/textream",
+    "url": "https://github.com/f/textream",
+    "tipo": "app",
+    "categoria": "video",
+    "destaque": "media",
+    "o_que_faz": "Teleprompter gratuito para Mac, iPhone e iPad que acompanha a sua voz: destaca cada palavra que você fala e pausa quando você para.",
+    "para_que_serve": [
+      "Gravar vídeo ou aula olhando para a câmera sem decorar o texto",
+      "Apresentar em reunião com o roteiro numa janelinha no topo da tela",
+      "Gravar no iPhone com o texto perto da câmera"
+    ],
+    "alternativa_a": "teleprompters pagos",
+    "precisa": [
+      "Instalar e usar"
+    ],
+    "atencao": "Só Mac, iPhone e iPad.",
+    "atencao_forte": false,
+    "licenca": "MIT",
+    "licenca_alerta": false,
+    "estrelas": "4,5k",
+    "ultimo_push": "30/11/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/a264c1d7244b09ee7be816da9ed2bfd1e7a329d90d9c953c82f9012a8cb7e188/f/textream",
+    "primeiro_passo": "Baixe grátis na App Store (Mac, iPhone e iPad) ou o .dmg na página de Releases do GitHub.",
+    "testado": false
+  },
+  {
+    "nome": "Vibecraft",
+    "repo": "Nearcyan/vibecraft",
+    "url": "https://github.com/Nearcyan/vibecraft",
+    "tipo": "app",
+    "categoria": "agent",
+    "destaque": "baixa",
+    "o_que_faz": "Mostra o Claude Code trabalhando como um personagem numa oficina 3D no navegador: cada ferramenta que ele usa vira uma estação (ler é a estante, escrever é a mesa).",
+    "para_que_serve": [
+      "Acompanhar de um jeito visual o que o agente está fazendo",
+      "Mostrar como funciona um agente de código numa aula ou demo"
+    ],
+    "alternativa_a": null,
+    "precisa": [
+      "Claude Code",
+      "Terminal"
+    ],
+    "atencao": "Mais curiosidade que ferramenta de trabalho. Sem atualização desde jan/2026.",
+    "atencao_forte": true,
+    "licenca": "MIT",
+    "licenca_alerta": false,
+    "estrelas": "1,5k",
+    "ultimo_push": "18/01/2026",
+    "situacao": "Parado",
+    "situacao_alerta": true,
+    "imagem": "https://opengraph.githubassets.com/f871927141567da9d6782dc0c77dd46113b8599d610687beaa3bfc959b168b9a/Nearcyan/vibecraft",
+    "primeiro_passo": "No terminal: `npx vibecraft setup` e depois `npx vibecraft`. Abra http://localhost:4003 e use o Claude Code normalmente.",
+    "testado": false
   }
 ]
