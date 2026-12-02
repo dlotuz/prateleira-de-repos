@@ -3223,5 +3223,244 @@
     "imagem": "https://opengraph.githubassets.com/d5f043dd64375904a248fa10921e631a4c5d675b1ae5f7ac0925714e6f4344c3/crawlseo/crawlseo",
     "primeiro_passo": "Siga o README: copie o `.env.example`, coloque as credenciais do Google e suba com Docker Compose.",
     "testado": false
+  },
+  {
+    "nome": "DeepTutor",
+    "repo": "HKUDS/DeepTutor",
+    "url": "https://github.com/HKUDS/DeepTutor",
+    "tipo": "app",
+    "categoria": "doc",
+    "destaque": "alta",
+    "o_que_faz": "Tutor de IA pessoal: você coloca seus PDFs e materiais, e ele explica, responde dúvidas, monta exercícios e até aulas narradas em vídeo, lembrando o que você já estudou.",
+    "para_que_serve": [
+      "Estudar uma matéria a partir dos seus próprios livros e apostilas",
+      "Tirar dúvida com explicação passo a passo e exercícios para treinar",
+      "Ter um histórico do que já aprendeu e do que falta"
+    ],
+    "alternativa_a": "NotebookLM",
+    "precisa": [
+      "Instalar e usar",
+      "Chave de API paga"
+    ],
+    "atencao": "Precisa de um modelo de IA: chave de API, login com o plano do ChatGPT (via Codex) ou um modelo local. O app de Mac e Windows já vem com tudo, sem terminal.",
+    "atencao_forte": false,
+    "licenca": "Apache-2.0",
+    "licenca_alerta": false,
+    "estrelas": "65k",
+    "ultimo_push": "02/12/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/4ac10aabdc4ffd5f4b8c1acb58c0b93b7abad926b8defff5de0af0460128ae77/HKUDS/DeepTutor",
+    "primeiro_passo": "Baixe o app Open DeepTutor para Mac ou Windows na página de releases e configure o modelo na primeira abertura.",
+    "testado": false
+  },
+  {
+    "nome": "OpenMAIC",
+    "repo": "THU-MAIC/OpenMAIC",
+    "url": "https://github.com/THU-MAIC/OpenMAIC",
+    "tipo": "app",
+    "categoria": "doc",
+    "destaque": "alta",
+    "o_que_faz": "Transforma um PDF ou um tema numa sala de aula interativa, com professor e colegas de IA que explicam, perguntam e discutem com você.",
+    "para_que_serve": [
+      "Estudar um material de forma ativa, como numa aula, em vez de só ler",
+      "Gerar uma aula completa sobre um tema em poucos minutos",
+      "Exportar a aula em vídeo ou arquivo para revisar depois"
+    ],
+    "alternativa_a": null,
+    "precisa": [
+      "Navegador",
+      "Chave de API paga"
+    ],
+    "atencao": "Feito pela Universidade Tsinghua. Instalar no seu computador dá trabalho (pnpm, Docker e chaves de IA); para conhecer, use a demonstração online.",
+    "atencao_forte": false,
+    "licenca": "MIT",
+    "licenca_alerta": false,
+    "estrelas": "46k",
+    "ultimo_push": "02/12/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/40572f63c03df8ed53f3c1d603031b80a7f42f1f871ca2ac11787a1739402cd3/THU-MAIC/OpenMAIC",
+    "primeiro_passo": "Teste na demonstração em open.maic.chat. Para instalar, siga o \"Quick start\" do README.",
+    "testado": false
+  },
+  {
+    "nome": "Papermorph",
+    "repo": "DozenTwelve/Papermorph",
+    "url": "https://github.com/DozenTwelve/Papermorph",
+    "tipo": "skill",
+    "categoria": "doc",
+    "destaque": "media",
+    "o_que_faz": "Skill que transforma um livro ou apostila em aulas narradas e interativas na web, histórias em filmes de fantoche de papel e livros em documentários curtos.",
+    "para_que_serve": [
+      "Transformar um livro didático em aulas com narração e exercícios",
+      "Fazer um filme infantil narrado a partir de uma história",
+      "Criar um site explorável sobre um livro ou artigo"
+    ],
+    "alternativa_a": null,
+    "precisa": [
+      "Claude Code",
+      "Terminal"
+    ],
+    "atencao": "Precisa de uv, ffmpeg e dos navegadores do Playwright. A narração usa Edge TTS (online) ou Kokoro (no computador). Use com material que você tem direito de adaptar.",
+    "atencao_forte": false,
+    "licenca": "MIT",
+    "licenca_alerta": false,
+    "estrelas": "2,6k",
+    "ultimo_push": "01/12/2026",
+    "situacao": "Novo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/9859a6d1eaa4806b0002f1a9ab345438a8be5fd2ac11979d79a09ace7023fea8/DozenTwelve/Papermorph",
+    "primeiro_passo": "No terminal: `npx skills add DozenTwelve/Papermorph --skill papermorph --agent claude-code`.",
+    "testado": false
+  },
+  {
+    "nome": "rederive",
+    "repo": "EricJujianZou/rederive",
+    "url": "https://github.com/EricJujianZou/rederive",
+    "tipo": "skill",
+    "categoria": "apps",
+    "destaque": "media",
+    "o_que_faz": "Skill que te ajuda a entender o código que a IA escreveu por você: em vez de explicar, ela pergunta como você construiria cada parte até você chegar sozinho às decisões.",
+    "para_que_serve": [
+      "Conseguir explicar numa entrevista ou no trabalho um projeto feito com IA",
+      "Aprender de verdade com o código gerado, em vez de só aceitar",
+      "Revisar as decisões de arquitetura de um repositório"
+    ],
+    "alternativa_a": null,
+    "precisa": [
+      "Claude Code",
+      "Terminal"
+    ],
+    "atencao": "Ela só faz perguntas, não dá a resposta pronta: é proposital. O instalador coloca a skill em todos os agentes que achar no projeto.",
+    "atencao_forte": false,
+    "licenca": "MIT",
+    "licenca_alerta": false,
+    "estrelas": "1,9k",
+    "ultimo_push": "19/11/2026",
+    "situacao": "Novo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/0bbb782ccbbddbc5d4ed4681e979fb0e356129abd6b642a636376c2aad9d167d/EricJujianZou/rederive",
+    "primeiro_passo": "No Claude Code: `/plugin marketplace add EricJujianZou/rederive`. Em outros agentes: `npx skills add EricJujianZou/rederive`.",
+    "testado": false
+  },
+  {
+    "nome": "Anki MCP Server",
+    "repo": "ankimcp/anki-mcp-server",
+    "url": "https://github.com/ankimcp/anki-mcp-server",
+    "tipo": "mcp",
+    "categoria": "doc",
+    "destaque": "media",
+    "o_que_faz": "Liga o Claude ao Anki, o app de flashcards com repetição espaçada: você conversa e ele cria, revisa e organiza os seus cartões.",
+    "para_que_serve": [
+      "Pedir ao Claude para transformar um texto ou aula em flashcards",
+      "Revisar e corrigir cartões antigos conversando",
+      "Estudar com o Claude fazendo as perguntas dos seus cartões"
+    ],
+    "alternativa_a": null,
+    "precisa": [
+      "Instalar e usar",
+      "Claude Code"
+    ],
+    "atencao": "Precisa do Anki aberto no computador. O caminho mais simples é o complemento AnkiMCP dentro do próprio Anki, sem instalar Node.",
+    "atencao_forte": false,
+    "licenca": "MIT",
+    "licenca_alerta": false,
+    "estrelas": "589",
+    "ultimo_push": "29/11/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/95d6747bc619bba3b09311cc4d8e9db9b60c573cdec1a950ba373df3bf6c7f1d/ankimcp/anki-mcp-server",
+    "primeiro_passo": "No Anki, instale o complemento AnkiMCP (código 124672614 em Ferramentas > Complementos) e siga o guia em ankimcp.ai para ligar ao Claude.",
+    "testado": false
+  },
+  {
+    "nome": "KnowNote",
+    "repo": "mrsibe/KnowNote",
+    "url": "https://github.com/mrsibe/KnowNote",
+    "tipo": "app",
+    "categoria": "doc",
+    "destaque": "media",
+    "o_que_faz": "Espaço de pesquisa no seu computador: importa PDF, Word, PowerPoint e páginas da web e deixa você conversar com esse material, com o modelo de IA que escolher.",
+    "para_que_serve": [
+      "Fazer perguntas sobre os seus documentos sem subir nada para a nuvem",
+      "Juntar o material de um estudo ou projeto num lugar só",
+      "Usar um modelo local pelo Ollama para ficar 100% offline"
+    ],
+    "alternativa_a": "NotebookLM",
+    "precisa": [
+      "Instalar e usar",
+      "Chave de API paga"
+    ],
+    "atencao": "Não vem com modelo de IA: você liga uma chave de API ou um modelo local (Ollama). Só a pergunta enviada ao modelo sai do computador.",
+    "atencao_forte": false,
+    "licenca": "GPL-3.0",
+    "licenca_alerta": false,
+    "estrelas": "1,2k",
+    "ultimo_push": "02/10/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/8ed8398870140d4f365b2f576ed9128fa24f49b0b53ead2ba84e1a3b4742ecce/mrsibe/KnowNote",
+    "primeiro_passo": "Baixe o app na página de releases, abra e configure o modelo de IA.",
+    "testado": false
+  },
+  {
+    "nome": "Education Agent Skills",
+    "repo": "GarethManning/education-agent-skills",
+    "url": "https://github.com/GarethManning/education-agent-skills",
+    "tipo": "skill",
+    "categoria": "cursos",
+    "destaque": "media",
+    "o_que_faz": "165 skills para professores e alunos baseadas em pesquisa sobre ensino: planejar aula, criar avaliação, dar feedback, montar slides e um modo coach de estudo para o aluno.",
+    "para_que_serve": [
+      "Planejar aulas e sequências didáticas com o Claude",
+      "Criar avaliações, rubricas e feedback para alunos",
+      "Dar ao aluno um coach de estudos separado das ferramentas do professor"
+    ],
+    "alternativa_a": null,
+    "precisa": [
+      "Claude Code"
+    ],
+    "atencao": "Conteúdo em inglês e com a cara do ensino de países anglófonos; adapte para a realidade brasileira. Roda na sua conta de IA, sem servidor de terceiros.",
+    "atencao_forte": false,
+    "licenca": "CC BY-SA 4.0",
+    "licenca_alerta": false,
+    "estrelas": "1,1k",
+    "ultimo_push": "29/11/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/24874d0249adff15c7a5ae75d95dc2a78e29d0e6c0ea907a3c8279e75e1dc4ef/GarethManning/education-agent-skills",
+    "primeiro_passo": "Instale o plugin `educator-toolkit` pelo README (professores) ou o `edu-student` (alunos).",
+    "testado": false
+  },
+  {
+    "nome": "LLPlayer",
+    "repo": "umlx5h/LLPlayer",
+    "url": "https://github.com/umlx5h/LLPlayer",
+    "tipo": "app",
+    "categoria": "video",
+    "destaque": "baixa",
+    "o_que_faz": "Player de vídeo para aprender idiomas: mostra duas legendas ao mesmo tempo, gera legenda com IA para qualquer vídeo e traduz em tempo real.",
+    "para_que_serve": [
+      "Aprender inglês vendo série ou vídeo com legenda nos dois idiomas",
+      "Gerar legenda para vídeo que não tem",
+      "Consultar uma palavra da legenda sem pausar"
+    ],
+    "alternativa_a": null,
+    "precisa": [
+      "Instalar e usar",
+      "Só Windows"
+    ],
+    "atencao": "Só funciona no Windows 10 e 11. A tradução pode usar Google, DeepL, OpenAI ou um modelo local.",
+    "atencao_forte": false,
+    "licenca": "GPL-3.0",
+    "licenca_alerta": false,
+    "estrelas": "4,8k",
+    "ultimo_push": "05/11/2026",
+    "situacao": "Só Windows",
+    "situacao_alerta": true,
+    "imagem": "https://opengraph.githubassets.com/47f3d83651f2ef071d87b43947705a60c8a61abbcf806f6e062e653615d96f9f/umlx5h/LLPlayer",
+    "primeiro_passo": "Baixe a versão mais recente na página de releases e abra um vídeo.",
+    "testado": false
   }
 ]

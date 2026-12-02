@@ -1,6 +1,6 @@
 # Prateleira de Repositórios
 
-Repositórios de IA de código aberto, separados pelo que você quer fazer. São 112 até agora. Cada um diz o que faz, o que precisa para rodar, quanto custa e qual produto conhecido ele substitui.
+Repositórios de IA de código aberto, separados pelo que você quer fazer. São 120 até agora. Cada um diz o que faz, o que precisa para rodar, quanto custa e qual produto conhecido ele substitui.
 
 **Versão com filtros:** https://www.productweekly.com.br/prateleira
 
@@ -29,6 +29,7 @@ Antes de instalar, verifique este repositório: <link do repositório>. Leia o R
 - [anarlog](#anarlog): Anotador de reuniões no estilo do Granola, que roda no computador.
 - [Claude Code Safety Net](#claude-code-safety-net): Trava de segurança que roda antes de cada comando do agente e bloqueia o que é destrutivo, como apagar pastas, desfazer trabalho no Git ou ler arquivos de senha.
 - [claude-video (/watch)](#claude-video-watch): Dá ao Claude a capacidade de assistir um vídeo.
+- [DeepTutor](#deeptutor): Tutor de IA pessoal.
 - [Diagram Design](#diagram-design): Skill que faz o agente desenhar diagramas com cara de revista.
 - [Emil Kowalski Skills](#emil-kowalski-skills): 19 skills de design engineering do Emil Kowalski (ex-Vercel e Linear) para animação e acabamento de interface: escolhem a curva e a duração certas, revisam animações, coordenam o que se mexe junto e testam a tela com dados extremos.
 - [FFmpeg Skill](#ffmpeg-skill): Dá ao agente de código um editor de vídeo local.
@@ -42,6 +43,7 @@ Antes de instalar, verifique este repositório: <link do repositório>. Leia o R
 - [last30days](#last30days): Skill que pesquisa o que as pessoas falaram de um tema nos últimos 30 dias no Reddit, X, YouTube, Hacker News e outros, e devolve um resumo com o que mais repercutiu.
 - [MarkItDown](#markitdown): Converte PDF, Word, Excel, PowerPoint e HTML em Markdown, que é o formato que o agente lê melhor.
 - [Modern Web Guidance](#modern-web-guidance): Skill oficial mantida pelas equipes do Chrome, Edge, Firefox e MDN que ensina o agente a usar os recursos atuais da web em vez de código antigo e pesado.
+- [OpenMAIC](#openmaic): Transforma um PDF ou um tema numa sala de aula interativa, com professor e colegas de IA que explicam, perguntam e discutem com você.
 - [Plannotator](#plannotator): Abre no navegador o plano, o documento ou o código que o agente fez, para você marcar trechos, comentar e mandar o retorno de volta para ele.
 - [Postiz](#postiz): Agenda e publica posts em várias redes (Instagram, LinkedIn, TikTok, YouTube e outras), com um agente de IA que ajuda a criar e programar.
 - [Superpowers](#superpowers): Método completo de desenvolvimento para o agente.
@@ -52,18 +54,37 @@ Antes de instalar, verifique este repositório: <link do repositório>. Leia o R
 
 ## O que você quer fazer?
 
-- [Ler, pesquisar e escrever](#ler-pesquisar-e-escrever) (6)
+- [Ler, pesquisar e escrever](#ler-pesquisar-e-escrever) (11)
 - [Transcrever e trabalhar com voz](#transcrever-e-trabalhar-com-voz) (7)
-- [Criar e editar vídeo](#criar-e-editar-video) (24)
+- [Criar e editar vídeo](#criar-e-editar-video) (25)
 - [Design, apresentações e imagens](#design-apresentacoes-e-imagens) (13)
 - [Deixar o design feito com IA mais bonito](#deixar-o-design-feito-com-ia-mais-bonito) (12)
 - [Organizar o dia a dia](#organizar-o-dia-a-dia) (13)
 - [Finanças, viagem e currículo](#financas-viagem-e-curriculo) (5)
 - [Agentes e automação](#agentes-e-automacao) (17)
-- [Cursos, área de membros e comunidade](#cursos-area-de-membros-e-comunidade) (1)
-- [Construir apps e interfaces](#construir-apps-e-interfaces) (14)
+- [Cursos, área de membros e comunidade](#cursos-area-de-membros-e-comunidade) (2)
+- [Construir apps e interfaces](#construir-apps-e-interfaces) (15)
 
 ## Ler, pesquisar e escrever
+
+### DeepTutor
+
+`App` · comece por esta · [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)
+
+Tutor de IA pessoal: você coloca seus PDFs e materiais, e ele explica, responde dúvidas, monta exercícios e até aulas narradas em vídeo, lembrando o que você já estudou.
+
+**Alternativa a:** NotebookLM
+
+**Para que serve:**
+- Estudar uma matéria a partir dos seus próprios livros e apostilas
+- Tirar dúvida com explicação passo a passo e exercícios para treinar
+- Ter um histórico do que já aprendeu e do que falta
+
+**Como começar:** Baixe o app Open DeepTutor para Mac ou Windows na página de releases e configure o modelo na primeira abertura.
+
+**Nível:** Fácil · **Precisa de:** Instalar e usar, Chave de API paga · **Licença:** Apache-2.0 · **Estrelas:** 65k · **Último push:** 02/12/2026 · **Situação:** Ativo
+
+> **Atenção:** Precisa de um modelo de IA: chave de API, login com o plano do ChatGPT (via Codex) ou um modelo local. O app de Mac e Windows já vem com tudo, sem terminal.
 
 ### Firecrawl
 
@@ -131,6 +152,59 @@ Converte PDF, Word, Excel, PowerPoint e HTML em Markdown, que é o formato que o
 
 **Nível:** Médio · **Precisa de:** Terminal · **Licença:** MIT · **Estrelas:** 194k · **Último push:** 28/10/2026 · **Situação:** Ativo
 
+### OpenMAIC
+
+`App` · comece por esta · [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)
+
+Transforma um PDF ou um tema numa sala de aula interativa, com professor e colegas de IA que explicam, perguntam e discutem com você.
+
+**Para que serve:**
+- Estudar um material de forma ativa, como numa aula, em vez de só ler
+- Gerar uma aula completa sobre um tema em poucos minutos
+- Exportar a aula em vídeo ou arquivo para revisar depois
+
+**Como começar:** Teste na demonstração em open.maic.chat. Para instalar, siga o "Quick start" do README.
+
+**Nível:** Fácil · **Precisa de:** Navegador, Chave de API paga · **Licença:** MIT · **Estrelas:** 46k · **Último push:** 02/12/2026 · **Situação:** Ativo
+
+> **Atenção:** Feito pela Universidade Tsinghua. Instalar no seu computador dá trabalho (pnpm, Docker e chaves de IA); para conhecer, use a demonstração online.
+
+### Anki MCP Server
+
+`MCP` · [ankimcp/anki-mcp-server](https://github.com/ankimcp/anki-mcp-server)
+
+Liga o Claude ao Anki, o app de flashcards com repetição espaçada: você conversa e ele cria, revisa e organiza os seus cartões.
+
+**Para que serve:**
+- Pedir ao Claude para transformar um texto ou aula em flashcards
+- Revisar e corrigir cartões antigos conversando
+- Estudar com o Claude fazendo as perguntas dos seus cartões
+
+**Como começar:** No Anki, instale o complemento AnkiMCP (código 124672614 em Ferramentas > Complementos) e siga o guia em ankimcp.ai para ligar ao Claude.
+
+**Nível:** Médio · **Precisa de:** Instalar e usar, Claude Code · **Licença:** MIT · **Estrelas:** 589 · **Último push:** 29/11/2026 · **Situação:** Ativo
+
+> **Atenção:** Precisa do Anki aberto no computador. O caminho mais simples é o complemento AnkiMCP dentro do próprio Anki, sem instalar Node.
+
+### KnowNote
+
+`App` · [mrsibe/KnowNote](https://github.com/mrsibe/KnowNote)
+
+Espaço de pesquisa no seu computador: importa PDF, Word, PowerPoint e páginas da web e deixa você conversar com esse material, com o modelo de IA que escolher.
+
+**Alternativa a:** NotebookLM
+
+**Para que serve:**
+- Fazer perguntas sobre os seus documentos sem subir nada para a nuvem
+- Juntar o material de um estudo ou projeto num lugar só
+- Usar um modelo local pelo Ollama para ficar 100% offline
+
+**Como começar:** Baixe o app na página de releases, abra e configure o modelo de IA.
+
+**Nível:** Fácil · **Precisa de:** Instalar e usar, Chave de API paga · **Licença:** GPL-3.0 · **Estrelas:** 1,2k · **Último push:** 02/10/2026 · **Situação:** Ativo
+
+> **Atenção:** Não vem com modelo de IA: você liga uma chave de API ou um modelo local (Ollama). Só a pergunta enviada ao modelo sai do computador.
+
 ### Marketing Skills
 
 `Skill` · [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
@@ -144,6 +218,23 @@ Pacote de skills de marketing para o Claude Code: conversão, copy, SEO, analyti
 **Como começar:** Sem instrução específica. Passe o link para a sua IA (Claude Code, Codex…) e peça para ela instalar: `https://github.com/coreyhaines31/marketingskills`
 
 **Nível:** Médio · **Precisa de:** Claude Code · **Licença:** MIT · **Estrelas:** 61k · **Último push:** 18/11/2026 · **Situação:** Ativo
+
+### Papermorph
+
+`Skill` · [DozenTwelve/Papermorph](https://github.com/DozenTwelve/Papermorph)
+
+Skill que transforma um livro ou apostila em aulas narradas e interativas na web, histórias em filmes de fantoche de papel e livros em documentários curtos.
+
+**Para que serve:**
+- Transformar um livro didático em aulas com narração e exercícios
+- Fazer um filme infantil narrado a partir de uma história
+- Criar um site explorável sobre um livro ou artigo
+
+**Como começar:** No terminal: `npx skills add DozenTwelve/Papermorph --skill papermorph --agent claude-code`.
+
+**Nível:** Médio · **Precisa de:** Claude Code, Terminal · **Licença:** MIT · **Estrelas:** 2,6k · **Último push:** 01/12/2026 · **Situação:** Novo
+
+> **Atenção:** Precisa de uv, ffmpeg e dos navegadores do Playwright. A narração usa Edge TTS (online) ou Kokoro (no computador). Use com material que você tem direito de adaptar.
 
 ### global-law
 
@@ -600,6 +691,23 @@ Versão aberta do Higgsfield em cima do ComfyUI: 120 apps de imagem, vídeo, efe
 **Nível:** Avançado · **Precisa de:** GPU, Docker ou servidor · **Licença:** MIT · **Estrelas:** 1,6k · **Último push:** 18/11/2026 · **Situação:** Ativo
 
 > **Atenção:** Precisa de GPU: alugada por hora (Modal, RunPod) ou própria. Não roda bem no Mac.
+
+### LLPlayer
+
+`App` · [umlx5h/LLPlayer](https://github.com/umlx5h/LLPlayer)
+
+Player de vídeo para aprender idiomas: mostra duas legendas ao mesmo tempo, gera legenda com IA para qualquer vídeo e traduz em tempo real.
+
+**Para que serve:**
+- Aprender inglês vendo série ou vídeo com legenda nos dois idiomas
+- Gerar legenda para vídeo que não tem
+- Consultar uma palavra da legenda sem pausar
+
+**Como começar:** Baixe a versão mais recente na página de releases e abra um vídeo.
+
+**Nível:** Fácil · **Precisa de:** Instalar e usar, Só Windows · **Licença:** GPL-3.0 · **Estrelas:** 4,8k · **Último push:** 05/11/2026 · **Situação:** Só Windows
+
+> **Atenção:** Só funciona no Windows 10 e 11. A tradução pode usar Google, DeepL, OpenAI ou um modelo local.
 
 ### LosslessCut
 
@@ -1735,6 +1843,23 @@ Mostra o Claude Code trabalhando como um personagem numa oficina 3D no navegador
 
 ## Cursos, área de membros e comunidade
 
+### Education Agent Skills
+
+`Skill` · [GarethManning/education-agent-skills](https://github.com/GarethManning/education-agent-skills)
+
+165 skills para professores e alunos baseadas em pesquisa sobre ensino: planejar aula, criar avaliação, dar feedback, montar slides e um modo coach de estudo para o aluno.
+
+**Para que serve:**
+- Planejar aulas e sequências didáticas com o Claude
+- Criar avaliações, rubricas e feedback para alunos
+- Dar ao aluno um coach de estudos separado das ferramentas do professor
+
+**Como começar:** Instale o plugin `educator-toolkit` pelo README (professores) ou o `edu-student` (alunos).
+
+**Nível:** Médio · **Precisa de:** Claude Code · **Licença:** CC BY-SA 4.0 · **Estrelas:** 1,1k · **Último push:** 29/11/2026 · **Situação:** Ativo
+
+> **Atenção:** Conteúdo em inglês e com a cara do ensino de países anglófonos; adapte para a realidade brasileira. Roda na sua conta de IA, sem servidor de terceiros.
+
 ### Icarus
 
 `App` · [tiberiolemes/icarus-area-de-membros](https://github.com/tiberiolemes/icarus-area-de-membros)
@@ -1843,6 +1968,23 @@ Plataforma para publicar seus sites e apps no seu próprio servidor, com deploy 
 **Nível:** Avançado · **Precisa de:** Docker ou servidor, Terminal · **Licença:** Apache-2.0 · **Estrelas:** 15k · **Último push:** 02/12/2026 · **Situação:** Ativo
 
 > **Atenção:** Você precisa de um servidor seu (uma VPS, por exemplo) para hospedar os apps. Quem trabalha sozinho pode usar o app de desktop, que só liga o painel enquanto está aberto.
+
+### rederive
+
+`Skill` · [EricJujianZou/rederive](https://github.com/EricJujianZou/rederive)
+
+Skill que te ajuda a entender o código que a IA escreveu por você: em vez de explicar, ela pergunta como você construiria cada parte até você chegar sozinho às decisões.
+
+**Para que serve:**
+- Conseguir explicar numa entrevista ou no trabalho um projeto feito com IA
+- Aprender de verdade com o código gerado, em vez de só aceitar
+- Revisar as decisões de arquitetura de um repositório
+
+**Como começar:** No Claude Code: `/plugin marketplace add EricJujianZou/rederive`. Em outros agentes: `npx skills add EricJujianZou/rederive`.
+
+**Nível:** Médio · **Precisa de:** Claude Code, Terminal · **Licença:** MIT · **Estrelas:** 1,9k · **Último push:** 19/11/2026 · **Situação:** Novo
+
+> **Atenção:** Ela só faz perguntas, não dá a resposta pronta: é proposital. O instalador coloca a skill em todos os agentes que achar no projeto.
 
 ### ThinkRail
 
