@@ -3017,5 +3017,211 @@
     "imagem": "https://opengraph.githubassets.com/9bce4ceaabd5b747fd2da5362135676a2f847da916aa4974a6589a273f5e82af/jingyaogong/minimind",
     "primeiro_passo": "Clone o repositório, rode `pip install -r requirements.txt` e comece baixando o modelo pronto para testar antes de treinar.",
     "testado": false
+  },
+  {
+    "nome": "Agent Orchestrator",
+    "repo": "OrchestratorInc/agent-orchestrator",
+    "url": "https://github.com/OrchestratorInc/agent-orchestrator",
+    "tipo": "app",
+    "categoria": "agent",
+    "destaque": "media",
+    "o_que_faz": "App de desktop que coloca vários agentes de código trabalhando ao mesmo tempo: um agente principal divide a tarefa, cada parte roda numa cópia isolada do projeto e tudo aparece num quadro kanban com PR, testes e revisão.",
+    "para_que_serve": [
+      "Pôr Claude Code, Codex e outros agentes para tocar várias tarefas em paralelo",
+      "Ver num quadro só o que está esperando você: PR, teste quebrado ou revisão",
+      "Acompanhar e responder os agentes pelo celular"
+    ],
+    "alternativa_a": null,
+    "precisa": [
+      "Instalar e usar",
+      "Claude Code"
+    ],
+    "atencao": "Pede login numa conta da Orchestrator para ligar o desktop ao celular. Vários agentes em paralelo gastam o limite do seu plano bem mais rápido.",
+    "atencao_forte": false,
+    "licenca": "Apache-2.0",
+    "licenca_alerta": false,
+    "estrelas": "15k",
+    "ultimo_push": "02/12/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/33c0bb880a9911cf1d84f84fac5bd27f94e33906b728acc33cfa69704fcad64f/OrchestratorInc/agent-orchestrator",
+    "primeiro_passo": "Baixe o app para Mac, Windows ou Linux em orchestrator.inc/download e abra a pasta do seu projeto.",
+    "testado": false
+  },
+  {
+    "nome": "Openship",
+    "repo": "oblien/openship",
+    "url": "https://github.com/oblien/openship",
+    "tipo": "app",
+    "categoria": "apps",
+    "destaque": "media",
+    "o_que_faz": "Plataforma para publicar seus sites e apps no seu próprio servidor, com deploy automático a cada push, domínio e HTTPS configurados para você.",
+    "para_que_serve": [
+      "Publicar um projeto sem pagar Vercel ou Heroku",
+      "Fazer deploy automático sempre que subir código no GitHub",
+      "Gerenciar vários apps num servidor só"
+    ],
+    "alternativa_a": "Vercel e Heroku",
+    "precisa": [
+      "Docker ou servidor",
+      "Terminal"
+    ],
+    "atencao": "Você precisa de um servidor seu (uma VPS, por exemplo) para hospedar os apps. Quem trabalha sozinho pode usar o app de desktop, que só liga o painel enquanto está aberto.",
+    "atencao_forte": false,
+    "licenca": "Apache-2.0",
+    "licenca_alerta": false,
+    "estrelas": "15k",
+    "ultimo_push": "02/12/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/70c9103343e142dcbcc7396a17b56e2bc02e244ff2144c45f6439a17ab554cbc/oblien/openship",
+    "primeiro_passo": "No terminal: `curl -fsSL https://get.openship.io | sh` e depois `openship` para o assistente de configuração.",
+    "testado": false
+  },
+  {
+    "nome": "App Store Screenshots",
+    "repo": "ParthJadhav/app-store-screenshots",
+    "url": "https://github.com/ParthJadhav/app-store-screenshots",
+    "tipo": "skill",
+    "categoria": "visual",
+    "destaque": "media",
+    "o_que_faz": "Skill que monta para você um editor de imagens de divulgação do app para a App Store e o Google Play, com moldura de aparelho real e exportação em todos os tamanhos exigidos.",
+    "para_que_serve": [
+      "Fazer as imagens da loja de um app sem abrir o Figma",
+      "Exportar de uma vez todos os tamanhos de iPhone, iPad e Android",
+      "Fazer as imagens em vários idiomas"
+    ],
+    "alternativa_a": "Figma e geradores pagos de screenshots",
+    "precisa": [
+      "Claude Code",
+      "Terminal"
+    ],
+    "atencao": "Cria um projeto Next.js na pasta: rode numa pasta separada, não dentro do código do seu app.",
+    "atencao_forte": false,
+    "licenca": "MIT",
+    "licenca_alerta": false,
+    "estrelas": "8,1k",
+    "ultimo_push": "07/11/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/d6febcf24a7c12ed3aa4d74bb4e88d0a1c4523d4d44b4c840408086644564aad/ParthJadhav/app-store-screenshots",
+    "primeiro_passo": "No terminal: `npx skills add ParthJadhav/app-store-screenshots -a claude-code` e peça ao agente as imagens da loja do seu app.",
+    "testado": false
+  },
+  {
+    "nome": "BookOrbit",
+    "repo": "bookorbit/bookorbit",
+    "url": "https://github.com/bookorbit/bookorbit",
+    "tipo": "app",
+    "categoria": "prod",
+    "destaque": "baixa",
+    "o_que_faz": "Biblioteca própria para ebooks, PDFs, audiolivros e quadrinhos, que roda no seu servidor e tem app para iPhone e Apple Watch.",
+    "para_que_serve": [
+      "Juntar todos os seus livros e audiolivros num lugar só",
+      "Ler e ouvir o mesmo livro sincronizado",
+      "Levar a biblioteca para o celular e ler sem internet"
+    ],
+    "alternativa_a": "Kindle e Audible (para os arquivos que você já tem)",
+    "precisa": [
+      "Docker ou servidor"
+    ],
+    "atencao": "Serve para os arquivos que você já tem, não vende nem empresta livros. Tem uma demonstração online para testar antes de instalar.",
+    "atencao_forte": false,
+    "licenca": "AGPL-3.0",
+    "licenca_alerta": false,
+    "estrelas": "6,9k",
+    "ultimo_push": "02/12/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/6522352d8e15be1f4724a833b532783d8bbe692f5c8eddc872ed756fb8045c6e/bookorbit/bookorbit",
+    "primeiro_passo": "Abra a demonstração indicada no README para conhecer; para instalar, siga o passo a passo com Docker.",
+    "testado": false
+  },
+  {
+    "nome": "Dockhand",
+    "repo": "Finsys/dockhand",
+    "url": "https://github.com/Finsys/dockhand",
+    "tipo": "app",
+    "categoria": "apps",
+    "destaque": "baixa",
+    "o_que_faz": "Painel visual e moderno para gerenciar Docker: ver e reiniciar containers, editar arquivos Compose e publicar a partir do Git.",
+    "para_que_serve": [
+      "Cuidar dos containers de um servidor sem decorar comando",
+      "Ver logs e uso de memória de cada serviço",
+      "Publicar atualizações direto de um repositório Git"
+    ],
+    "alternativa_a": "Portainer",
+    "precisa": [
+      "Docker ou servidor"
+    ],
+    "atencao": "Grátis para uso pessoal e para testes, inclusive em empresa. Usar em produção numa empresa exige licença paga; cada versão vira Apache 2.0 depois de 4 anos.",
+    "atencao_forte": false,
+    "licenca": "Licença própria",
+    "licenca_alerta": true,
+    "estrelas": "7,3k",
+    "ultimo_push": "29/11/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/571c9d62466f8b7b440295a97020791c55afffd97f8c1c81b489bb42b097a932/Finsys/dockhand",
+    "primeiro_passo": "Siga o comando `docker run` do README e abra o painel no navegador.",
+    "testado": false
+  },
+  {
+    "nome": "Note67",
+    "repo": "ZapYap-com/note67",
+    "url": "https://github.com/ZapYap-com/note67",
+    "tipo": "app",
+    "categoria": "audio",
+    "destaque": "baixa",
+    "o_que_faz": "Assistente de notas de reunião que grava, transcreve com o Whisper e resume com IA, tudo no seu computador, sem mandar áudio para fora.",
+    "para_que_serve": [
+      "Ter a transcrição e o resumo de uma reunião sem usar serviço na nuvem",
+      "Gravar reuniões com assunto sigiloso",
+      "Tirar a lista de tarefas de uma conversa"
+    ],
+    "alternativa_a": "Granola e Otter",
+    "precisa": [
+      "Instalar e usar"
+    ],
+    "atencao": "Projeto pequeno e novo. Para resumos e tarefas precisa do Ollama rodando; só a transcrição funciona sem ele. Avise as pessoas antes de gravar.",
+    "atencao_forte": false,
+    "licenca": "AGPL-3.0",
+    "licenca_alerta": false,
+    "estrelas": "229",
+    "ultimo_push": "01/12/2026",
+    "situacao": "Novo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/7772e046c7b25641d8db10da22340d3c75f9de8eaf3d3fdfe4f6ee482de45f2d/ZapYap-com/note67",
+    "primeiro_passo": "Baixe o app para Mac ou Windows na página de releases, escolha o modelo de transcrição recomendado e grave.",
+    "testado": false
+  },
+  {
+    "nome": "crawlseo",
+    "repo": "crawlseo/crawlseo",
+    "url": "https://github.com/crawlseo/crawlseo",
+    "tipo": "app",
+    "categoria": "prod",
+    "destaque": "baixa",
+    "o_que_faz": "Painel de SEO gratuito que roda no seu servidor: junta Google Search Console, varredura do site e Core Web Vitals, e tem MCP para o agente consultar os dados.",
+    "para_que_serve": [
+      "Acompanhar como o seu site aparece no Google sem pagar ferramenta",
+      "Achar páginas com erro, lentas ou fora do índice",
+      "Perguntar ao Claude sobre o SEO do site usando os seus dados"
+    ],
+    "alternativa_a": "Ahrefs e Semrush",
+    "precisa": [
+      "Docker ou servidor"
+    ],
+    "atencao": "Você precisa criar credenciais do Google (OAuth) para ligar o Search Console. O MCP só lê, não muda nada. Pesquisa de palavras e backlinks usa a DataForSEO, que é paga e opcional.",
+    "atencao_forte": false,
+    "licenca": "MIT",
+    "licenca_alerta": false,
+    "estrelas": "724",
+    "ultimo_push": "22/11/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/d5f043dd64375904a248fa10921e631a4c5d675b1ae5f7ac0925714e6f4344c3/crawlseo/crawlseo",
+    "primeiro_passo": "Siga o README: copie o `.env.example`, coloque as credenciais do Google e suba com Docker Compose.",
+    "testado": false
   }
 ]

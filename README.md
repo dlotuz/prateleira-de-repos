@@ -1,6 +1,6 @@
 # Prateleira de Repositórios
 
-Repositórios de IA de código aberto, separados pelo que você quer fazer. São 105 até agora. Cada um diz o que faz, o que precisa para rodar, quanto custa e qual produto conhecido ele substitui.
+Repositórios de IA de código aberto, separados pelo que você quer fazer. São 112 até agora. Cada um diz o que faz, o que precisa para rodar, quanto custa e qual produto conhecido ele substitui.
 
 **Versão com filtros:** https://www.productweekly.com.br/prateleira
 
@@ -53,15 +53,15 @@ Antes de instalar, verifique este repositório: <link do repositório>. Leia o R
 ## O que você quer fazer?
 
 - [Ler, pesquisar e escrever](#ler-pesquisar-e-escrever) (6)
-- [Transcrever e trabalhar com voz](#transcrever-e-trabalhar-com-voz) (6)
+- [Transcrever e trabalhar com voz](#transcrever-e-trabalhar-com-voz) (7)
 - [Criar e editar vídeo](#criar-e-editar-video) (24)
-- [Design, apresentações e imagens](#design-apresentacoes-e-imagens) (12)
+- [Design, apresentações e imagens](#design-apresentacoes-e-imagens) (13)
 - [Deixar o design feito com IA mais bonito](#deixar-o-design-feito-com-ia-mais-bonito) (12)
-- [Organizar o dia a dia](#organizar-o-dia-a-dia) (11)
+- [Organizar o dia a dia](#organizar-o-dia-a-dia) (13)
 - [Finanças, viagem e currículo](#financas-viagem-e-curriculo) (5)
-- [Agentes e automação](#agentes-e-automacao) (16)
+- [Agentes e automação](#agentes-e-automacao) (17)
 - [Cursos, área de membros e comunidade](#cursos-area-de-membros-e-comunidade) (1)
-- [Construir apps e interfaces](#construir-apps-e-interfaces) (12)
+- [Construir apps e interfaces](#construir-apps-e-interfaces) (14)
 
 ## Ler, pesquisar e escrever
 
@@ -265,6 +265,25 @@ Estúdio de voz que roda no computador, alternativa local à ElevenLabs: clona e
 **Nível:** Fácil · **Precisa de:** Instalar e usar · **Licença:** AGPL-3.0 · **Estrelas:** 104k · **Último push:** 08/11/2026 · **Situação:** Ativo
 
 > **Atenção:** AGPL, e trabalho pago para cliente pede a licença Pro. Faz mais que o GPT-SoVITS e tem interface: preferir este. Clonar voz só com consentimento.
+
+### Note67
+
+`App` · [ZapYap-com/note67](https://github.com/ZapYap-com/note67)
+
+Assistente de notas de reunião que grava, transcreve com o Whisper e resume com IA, tudo no seu computador, sem mandar áudio para fora.
+
+**Alternativa a:** Granola e Otter
+
+**Para que serve:**
+- Ter a transcrição e o resumo de uma reunião sem usar serviço na nuvem
+- Gravar reuniões com assunto sigiloso
+- Tirar a lista de tarefas de uma conversa
+
+**Como começar:** Baixe o app para Mac ou Windows na página de releases, escolha o modelo de transcrição recomendado e grave.
+
+**Nível:** Fácil · **Precisa de:** Instalar e usar · **Licença:** AGPL-3.0 · **Estrelas:** 229 · **Último push:** 01/12/2026 · **Situação:** Novo
+
+> **Atenção:** Projeto pequeno e novo. Para resumos e tarefas precisa do Ollama rodando; só a transcrição funciona sem ele. Avise as pessoas antes de gravar.
 
 
 ## Criar e editar vídeo
@@ -678,6 +697,25 @@ Skill que faz o agente desenhar diagramas com cara de revista: arquitetura, flux
 **Nível:** Médio · **Precisa de:** Claude Code, Terminal · **Licença:** MIT · **Estrelas:** 77k · **Último push:** 01/12/2026 · **Situação:** Ativo
 
 > **Atenção:** Funciona também no Codex, Cursor e Copilot. Não tem servidor nem coleta de dados; o diagrama só busca as fontes no Google Fonts quando é aberto. Só instale pelo repositório oficial: há cópias com o mesmo nome.
+
+### App Store Screenshots
+
+`Skill` · [ParthJadhav/app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots)
+
+Skill que monta para você um editor de imagens de divulgação do app para a App Store e o Google Play, com moldura de aparelho real e exportação em todos os tamanhos exigidos.
+
+**Alternativa a:** Figma e geradores pagos de screenshots
+
+**Para que serve:**
+- Fazer as imagens da loja de um app sem abrir o Figma
+- Exportar de uma vez todos os tamanhos de iPhone, iPad e Android
+- Fazer as imagens em vários idiomas
+
+**Como começar:** No terminal: `npx skills add ParthJadhav/app-store-screenshots -a claude-code` e peça ao agente as imagens da loja do seu app.
+
+**Nível:** Médio · **Precisa de:** Claude Code, Terminal · **Licença:** MIT · **Estrelas:** 8,1k · **Último push:** 07/11/2026 · **Situação:** Ativo
+
+> **Atenção:** Cria um projeto Next.js na pasta: rode numa pasta separada, não dentro do código do seu app.
 
 ### ComfyUI
 
@@ -1210,6 +1248,44 @@ Acesso remoto ao computador com baixa latência, até 120 quadros por segundo, e
 
 > **Atenção:** Projeto de out/2026. Acesso remoto exige cuidado com segurança.
 
+### BookOrbit
+
+`App` · [bookorbit/bookorbit](https://github.com/bookorbit/bookorbit)
+
+Biblioteca própria para ebooks, PDFs, audiolivros e quadrinhos, que roda no seu servidor e tem app para iPhone e Apple Watch.
+
+**Alternativa a:** Kindle e Audible (para os arquivos que você já tem)
+
+**Para que serve:**
+- Juntar todos os seus livros e audiolivros num lugar só
+- Ler e ouvir o mesmo livro sincronizado
+- Levar a biblioteca para o celular e ler sem internet
+
+**Como começar:** Abra a demonstração indicada no README para conhecer; para instalar, siga o passo a passo com Docker.
+
+**Nível:** Avançado · **Precisa de:** Docker ou servidor · **Licença:** AGPL-3.0 · **Estrelas:** 6,9k · **Último push:** 02/12/2026 · **Situação:** Ativo
+
+> **Atenção:** Serve para os arquivos que você já tem, não vende nem empresta livros. Tem uma demonstração online para testar antes de instalar.
+
+### crawlseo
+
+`App` · [crawlseo/crawlseo](https://github.com/crawlseo/crawlseo)
+
+Painel de SEO gratuito que roda no seu servidor: junta Google Search Console, varredura do site e Core Web Vitals, e tem MCP para o agente consultar os dados.
+
+**Alternativa a:** Ahrefs e Semrush
+
+**Para que serve:**
+- Acompanhar como o seu site aparece no Google sem pagar ferramenta
+- Achar páginas com erro, lentas ou fora do índice
+- Perguntar ao Claude sobre o SEO do site usando os seus dados
+
+**Como começar:** Siga o README: copie o `.env.example`, coloque as credenciais do Google e suba com Docker Compose.
+
+**Nível:** Avançado · **Precisa de:** Docker ou servidor · **Licença:** MIT · **Estrelas:** 724 · **Último push:** 22/11/2026 · **Situação:** Ativo
+
+> **Atenção:** Você precisa criar credenciais do Google (OAuth) para ligar o Search Console. O MCP só lê, não muda nada. Pesquisa de palavras e backlinks usa a DataForSEO, que é paga e opcional.
+
 ### Plane
 
 `App` · [makeplane/plane](https://github.com/makeplane/plane)
@@ -1411,6 +1487,23 @@ Abre no navegador o plano, o documento ou o código que o agente fez, para você
 **Nível:** Médio · **Precisa de:** Claude Code, Terminal · **Licença:** Apache-2.0 · **Estrelas:** 16k · **Último push:** 01/12/2026 · **Situação:** Ativo
 
 > **Atenção:** Funciona também com Codex, Copilot CLI, Gemini CLI e outros. Roda local no navegador; o recurso de compartilhar gera link com o conteúdo, então cuidado ao compartilhar código da empresa.
+
+### Agent Orchestrator
+
+`App` · [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator)
+
+App de desktop que coloca vários agentes de código trabalhando ao mesmo tempo: um agente principal divide a tarefa, cada parte roda numa cópia isolada do projeto e tudo aparece num quadro kanban com PR, testes e revisão.
+
+**Para que serve:**
+- Pôr Claude Code, Codex e outros agentes para tocar várias tarefas em paralelo
+- Ver num quadro só o que está esperando você: PR, teste quebrado ou revisão
+- Acompanhar e responder os agentes pelo celular
+
+**Como começar:** Baixe o app para Mac, Windows ou Linux em orchestrator.inc/download e abra a pasta do seu projeto.
+
+**Nível:** Médio · **Precisa de:** Instalar e usar, Claude Code · **Licença:** Apache-2.0 · **Estrelas:** 15k · **Último push:** 02/12/2026 · **Situação:** Ativo
+
+> **Atenção:** Pede login numa conta da Orchestrator para ligar o desktop ao celular. Vários agentes em paralelo gastam o limite do seu plano bem mais rápido.
 
 ### CLI-Anything
 
@@ -1732,6 +1825,25 @@ Ferramenta de revisão de código do Alibaba: mistura verificações automática
 
 > **Atenção:** Precisa do Git 2.41 ou mais novo. A skill instala sozinha o comando `ocr` se faltar; prefira instalar antes, com `npm install -g @alibaba-group/open-code-review`.
 
+### Openship
+
+`App` · [oblien/openship](https://github.com/oblien/openship)
+
+Plataforma para publicar seus sites e apps no seu próprio servidor, com deploy automático a cada push, domínio e HTTPS configurados para você.
+
+**Alternativa a:** Vercel e Heroku
+
+**Para que serve:**
+- Publicar um projeto sem pagar Vercel ou Heroku
+- Fazer deploy automático sempre que subir código no GitHub
+- Gerenciar vários apps num servidor só
+
+**Como começar:** No terminal: `curl -fsSL https://get.openship.io | sh` e depois `openship` para o assistente de configuração.
+
+**Nível:** Avançado · **Precisa de:** Docker ou servidor, Terminal · **Licença:** Apache-2.0 · **Estrelas:** 15k · **Último push:** 02/12/2026 · **Situação:** Ativo
+
+> **Atenção:** Você precisa de um servidor seu (uma VPS, por exemplo) para hospedar os apps. Quem trabalha sozinho pode usar o app de desktop, que só liga o painel enquanto está aberto.
+
 ### ThinkRail
 
 `App` · [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail)
@@ -1778,6 +1890,25 @@ Biblioteca de componentes React para produtos com IA: chat, indicador de "pensan
 **Nível:** Avançado · **Precisa de:** Programar · **Licença:** MIT · **Estrelas:** 1,1k · **Último push:** 02/10/2026 · **Situação:** Ativo
 
 > **Atenção:** Só vale se você for construir um produto em React. Esta é a parte grátis; o resto é pago.
+
+### Dockhand
+
+`App` · [Finsys/dockhand](https://github.com/Finsys/dockhand)
+
+Painel visual e moderno para gerenciar Docker: ver e reiniciar containers, editar arquivos Compose e publicar a partir do Git.
+
+**Alternativa a:** Portainer
+
+**Para que serve:**
+- Cuidar dos containers de um servidor sem decorar comando
+- Ver logs e uso de memória de cada serviço
+- Publicar atualizações direto de um repositório Git
+
+**Como começar:** Siga o comando `docker run` do README e abra o painel no navegador.
+
+**Nível:** Avançado · **Precisa de:** Docker ou servidor · **Licença:** Licença própria · **Estrelas:** 7,3k · **Último push:** 29/11/2026 · **Situação:** Ativo
+
+> **Atenção:** Grátis para uso pessoal e para testes, inclusive em empresa. Usar em produção numa empresa exige licença paga; cada versão vira Apache 2.0 depois de 4 anos.
 
 ### Exact
 
@@ -1891,4 +2022,4 @@ Conhece uma ferramenta de IA de código aberto que resolve um problema real? [Ab
 
 O conteúdo desta lista está sob [CC BY 4.0](LICENSE): pode copiar e adaptar, dando o crédito. Cada ferramenta tem a sua própria licença, indicada no item.
 
-Estrelas e data do último push conferidos no GitHub. Lista gerada em 01/12/2026.
+Estrelas e data do último push conferidos no GitHub. Lista gerada em 02/12/2026.
