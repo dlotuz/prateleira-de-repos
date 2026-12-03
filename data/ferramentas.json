@@ -3462,5 +3462,154 @@
     "imagem": "https://opengraph.githubassets.com/47f3d83651f2ef071d87b43947705a60c8a61abbcf806f6e062e653615d96f9f/umlx5h/LLPlayer",
     "primeiro_passo": "Baixe a versão mais recente na página de releases e abra um vídeo.",
     "testado": false
+  },
+  {
+    "nome": "GenOffice",
+    "repo": "genspark-ai/genoffice",
+    "url": "https://github.com/genspark-ai/genoffice",
+    "tipo": "app",
+    "categoria": "prod",
+    "destaque": "alta",
+    "o_que_faz": "Pacote de escritório aberto, alternativa ao Microsoft Office: abre e salva Word, Excel, PowerPoint e PDF de verdade, com um agente de IA embutido que edita os arquivos para você.",
+    "para_que_serve": [
+      "Pedir para a IA montar ou revisar uma planilha, um documento ou uma apresentação no formato original",
+      "Editar e converter arquivos do Office sem pagar licença",
+      "Deixar o Claude Code ou o Codex mexer em arquivos do Office pela skill que vem junto"
+    ],
+    "alternativa_a": "Microsoft Office com Copilot",
+    "precisa": [
+      "Instalar e usar",
+      "Chave de API paga"
+    ],
+    "atencao": "Os arquivos ficam no seu computador; só as chamadas de IA saem, para o provedor que você escolher (sua chave do Claude, OpenAI, Gemini ou um modelo local). O login da Genspark é opcional.",
+    "atencao_forte": false,
+    "licenca": "Apache-2.0",
+    "licenca_alerta": false,
+    "estrelas": "13,3k",
+    "ultimo_push": "03/12/2026",
+    "situacao": "Novo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/00e9da643967c0d29152545cd4ff2651fe855265421ada5d1a345dc1f068029f/genspark-ai/genoffice",
+    "primeiro_passo": "Baixe o instalador para Mac, Windows ou Linux na página de releases e configure o modelo de IA na primeira abertura.",
+    "testado": false
+  },
+  {
+    "nome": "OpenShorts",
+    "repo": "mutonby/openshorts",
+    "url": "https://github.com/mutonby/openshorts",
+    "tipo": "app",
+    "categoria": "video",
+    "destaque": "media",
+    "o_que_faz": "Corta vídeos longos em cortes verticais para Shorts, Reels e TikTok, escolhendo os melhores momentos e seguindo o rosto de quem fala. Também cria vídeos com atores de IA.",
+    "para_que_serve": [
+      "Transformar uma live, palestra ou podcast em vários cortes curtos",
+      "Gerar título, legenda e miniatura para o YouTube",
+      "Testar vídeos de anúncio com atores de IA"
+    ],
+    "alternativa_a": "OpusClip",
+    "precisa": [
+      "Docker ou servidor",
+      "Chave de API paga"
+    ],
+    "atencao": "Para rodar no seu computador precisa de Docker, 8 GB de memória e chaves próprias (Gemini, ElevenLabs e fal.ai). Existe uma versão paga na nuvem, que não é necessária.",
+    "atencao_forte": false,
+    "licenca": "MIT",
+    "licenca_alerta": false,
+    "estrelas": "10,2k",
+    "ultimo_push": "03/12/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/5ff8edd7cd75951387605ec1335c0ae037e07f33fe21d1ffd6fe269ea63b5970/mutonby/openshorts",
+    "primeiro_passo": "Clone o repositório, coloque suas chaves no arquivo de configuração e suba com `docker compose up`.",
+    "testado": false
+  },
+  {
+    "nome": "Repowise",
+    "repo": "repowise-dev/repowise",
+    "url": "https://github.com/repowise-dev/repowise",
+    "tipo": "terminal",
+    "categoria": "apps",
+    "destaque": "media",
+    "o_que_faz": "Indexa o código, o histórico do git e os testes de um projeto no seu computador e entrega isso ao agente de IA: mapa da arquitetura, partes arriscadas, código morto e documentação gerada.",
+    "para_que_serve": [
+      "Fazer o Claude Code entender um projeto grande antes de mexer nele",
+      "Ver num painel quais arquivos mais quebram e quem mexe em cada parte",
+      "Achar chave ou senha que foi parar no código ou no histórico do git"
+    ],
+    "alternativa_a": "DeepWiki",
+    "precisa": [
+      "Terminal",
+      "Claude Code"
+    ],
+    "atencao": "A indexação roda local e não usa IA nem chave. A busca por significado é opcional e pode usar um modelo local no Ollama. Licença AGPL: pode usar à vontade; se modificar e oferecer como serviço, precisa abrir o código.",
+    "atencao_forte": false,
+    "licenca": "AGPL-3.0",
+    "licenca_alerta": true,
+    "estrelas": "8,5k",
+    "ultimo_push": "02/12/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/9301401424a7c5ec510512b01a975ddfa8fb45b1f34675644045aa40fc21f32e/repowise-dev/repowise",
+    "primeiro_passo": "`uv tool install repowise` (precisa de Python 3.11+), depois `repowise init --yes --no-prose` dentro do projeto e `repowise serve` para abrir o painel.",
+    "testado": false
+  },
+  {
+    "nome": "grepai",
+    "repo": "yoanbernabeu/grepai",
+    "url": "https://github.com/yoanbernabeu/grepai",
+    "tipo": "terminal",
+    "categoria": "apps",
+    "destaque": "media",
+    "o_que_faz": "Busca no código pelo significado, e não só pela palavra exata, rodando inteira no seu computador. O agente acha o trecho certo mais rápido e gasta menos tokens.",
+    "para_que_serve": [
+      "Perguntar \"onde o sistema calcula a taxa?\" e cair direto no arquivo certo",
+      "Mostrar ao agente quem chama cada função antes de alterar",
+      "Economizar tokens do Claude Code em projetos grandes"
+    ],
+    "alternativa_a": "Busca do Cursor",
+    "precisa": [
+      "Terminal",
+      "Claude Code"
+    ],
+    "atencao": "Precisa de um modelo de embeddings: o padrão é o Ollama no próprio computador, então o código não sai da máquina.",
+    "atencao_forte": false,
+    "licenca": "MIT",
+    "licenca_alerta": false,
+    "estrelas": "2k",
+    "ultimo_push": "02/11/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/b7851f55673c0f18e5a76fecdbad6a2d6b8e1d0c8309564b956726bcdca00448/yoanbernabeu/grepai",
+    "primeiro_passo": "`brew install yoanbernabeu/tap/grepai`, `ollama pull nomic-embed-text` e, na pasta do projeto, `grepai init` e `grepai watch`.",
+    "testado": false
+  },
+  {
+    "nome": "NetWatch",
+    "repo": "matthart1983/netwatch",
+    "url": "https://github.com/matthart1983/netwatch",
+    "tipo": "terminal",
+    "categoria": "prod",
+    "destaque": "baixa",
+    "o_que_faz": "Diagnóstico de rede no terminal: mostra o tráfego ao vivo, cada conexão aberta com o programa por trás dela e a latência de cada salto até o destino.",
+    "para_que_serve": [
+      "Descobrir qual programa está usando a internet ou deixando tudo lento",
+      "Ver para onde o computador está se conectando",
+      "Investigar queda e lentidão de rede sem instalar nada pesado"
+    ],
+    "alternativa_a": "Little Snitch (só para ver, sem bloquear) e Wireshark",
+    "precisa": [
+      "Terminal"
+    ],
+    "atencao": "Para ver o conteúdo dos pacotes, pede permissão de captura (administrador). Sem ela, mostra conexões e tráfego.",
+    "atencao_forte": false,
+    "licenca": "MIT",
+    "licenca_alerta": false,
+    "estrelas": "3,9k",
+    "ultimo_push": "03/12/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/f06cc12aa2977d90c8b4c75e6f540e1b5df543ba81fcf35cdce6d884a347ba11/matthart1983/netwatch",
+    "primeiro_passo": "`brew install netwatch` e rode `netwatch` no terminal.",
+    "testado": false
   }
 ]

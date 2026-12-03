@@ -1,6 +1,6 @@
 # Prateleira de Repositórios
 
-Repositórios de IA de código aberto, separados pelo que você quer fazer. São 120 até agora. Cada um diz o que faz, o que precisa para rodar, quanto custa e qual produto conhecido ele substitui.
+Repositórios de IA de código aberto, separados pelo que você quer fazer. São 125 até agora. Cada um diz o que faz, o que precisa para rodar, quanto custa e qual produto conhecido ele substitui.
 
 **Versão com filtros:** https://www.productweekly.com.br/prateleira
 
@@ -35,6 +35,7 @@ Antes de instalar, verifique este repositório: <link do repositório>. Leia o R
 - [FFmpeg Skill](#ffmpeg-skill): Dá ao agente de código um editor de vídeo local.
 - [Firecrawl](#firecrawl): Lê sites inteiros e devolve o conteúdo limpo, em Markdown ou JSON, pronto para um agente usar.
 - [Frontend Design](#frontend-design): Skill oficial da Anthropic que faz o agente agir como diretor de design.
+- [GenOffice](#genoffice): Pacote de escritório aberto, alternativa ao Microsoft Office.
 - [GSAP Skills](#gsap-skills): Skills oficiais do GSAP, a biblioteca de animação usada em sites como os da Apple: ensinam o agente a usar direito animação de entrada e saída, linha do tempo e efeito que acompanha a rolagem da página.
 - [Handy](#handy): Ditado por voz que roda inteiro no computador.
 - [Humanizer](#humanizer): Skill que reescreve texto gerado por IA para soar como uma pessoa escreveu, sem mudar o que ele diz.
@@ -56,14 +57,14 @@ Antes de instalar, verifique este repositório: <link do repositório>. Leia o R
 
 - [Ler, pesquisar e escrever](#ler-pesquisar-e-escrever) (11)
 - [Transcrever e trabalhar com voz](#transcrever-e-trabalhar-com-voz) (7)
-- [Criar e editar vídeo](#criar-e-editar-video) (25)
+- [Criar e editar vídeo](#criar-e-editar-video) (26)
 - [Design, apresentações e imagens](#design-apresentacoes-e-imagens) (13)
 - [Deixar o design feito com IA mais bonito](#deixar-o-design-feito-com-ia-mais-bonito) (12)
-- [Organizar o dia a dia](#organizar-o-dia-a-dia) (13)
+- [Organizar o dia a dia](#organizar-o-dia-a-dia) (15)
 - [Finanças, viagem e currículo](#financas-viagem-e-curriculo) (5)
 - [Agentes e automação](#agentes-e-automacao) (17)
 - [Cursos, área de membros e comunidade](#cursos-area-de-membros-e-comunidade) (2)
-- [Construir apps e interfaces](#construir-apps-e-interfaces) (15)
+- [Construir apps e interfaces](#construir-apps-e-interfaces) (17)
 
 ## Ler, pesquisar e escrever
 
@@ -592,6 +593,25 @@ Biblioteca Python para editar vídeo por script: cortar, juntar, pôr trilha e t
 **Como começar:** No terminal: `pip install moviepy` e peça ao Claude Code um script para cortar e juntar os seus vídeos.
 
 **Nível:** Avançado · **Precisa de:** Programar · **Licença:** MIT · **Estrelas:** 15k · **Último push:** 26/08/2026 · **Situação:** Ativo
+
+### OpenShorts
+
+`App` · [mutonby/openshorts](https://github.com/mutonby/openshorts)
+
+Corta vídeos longos em cortes verticais para Shorts, Reels e TikTok, escolhendo os melhores momentos e seguindo o rosto de quem fala. Também cria vídeos com atores de IA.
+
+**Alternativa a:** OpusClip
+
+**Para que serve:**
+- Transformar uma live, palestra ou podcast em vários cortes curtos
+- Gerar título, legenda e miniatura para o YouTube
+- Testar vídeos de anúncio com atores de IA
+
+**Como começar:** Clone o repositório, coloque suas chaves no arquivo de configuração e suba com `docker compose up`.
+
+**Nível:** Avançado · **Precisa de:** Docker ou servidor, Chave de API paga · **Licença:** MIT · **Estrelas:** 10,2k · **Último push:** 03/12/2026 · **Situação:** Ativo
+
+> **Atenção:** Para rodar no seu computador precisa de Docker, 8 GB de memória e chaves próprias (Gemini, ElevenLabs e fal.ai). Existe uma versão paga na nuvem, que não é necessária.
 
 ### rea-video
 
@@ -1233,6 +1253,25 @@ Anotador de reuniões no estilo do Granola, que roda no computador: escuta o áu
 
 > **Atenção:** A equipe agora toca um produto pago (char.com); o anarlog segue aberto e mantido, mas vale acompanhar.
 
+### GenOffice
+
+`App` · comece por esta · [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice)
+
+Pacote de escritório aberto, alternativa ao Microsoft Office: abre e salva Word, Excel, PowerPoint e PDF de verdade, com um agente de IA embutido que edita os arquivos para você.
+
+**Alternativa a:** Microsoft Office com Copilot
+
+**Para que serve:**
+- Pedir para a IA montar ou revisar uma planilha, um documento ou uma apresentação no formato original
+- Editar e converter arquivos do Office sem pagar licença
+- Deixar o Claude Code ou o Codex mexer em arquivos do Office pela skill que vem junto
+
+**Como começar:** Baixe o instalador para Mac, Windows ou Linux na página de releases e configure o modelo de IA na primeira abertura.
+
+**Nível:** Fácil · **Precisa de:** Instalar e usar, Chave de API paga · **Licença:** Apache-2.0 · **Estrelas:** 13,3k · **Último push:** 03/12/2026 · **Situação:** Novo
+
+> **Atenção:** Os arquivos ficam no seu computador; só as chamadas de IA saem, para o provedor que você escolher (sua chave do Claude, OpenAI, Gemini ou um modelo local). O login da Genspark é opcional.
+
 ### Postiz
 
 `App` · comece por esta · [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app)
@@ -1393,6 +1432,25 @@ Painel de SEO gratuito que roda no seu servidor: junta Google Search Console, va
 **Nível:** Avançado · **Precisa de:** Docker ou servidor · **Licença:** MIT · **Estrelas:** 724 · **Último push:** 22/11/2026 · **Situação:** Ativo
 
 > **Atenção:** Você precisa criar credenciais do Google (OAuth) para ligar o Search Console. O MCP só lê, não muda nada. Pesquisa de palavras e backlinks usa a DataForSEO, que é paga e opcional.
+
+### NetWatch
+
+`Terminal` · [matthart1983/netwatch](https://github.com/matthart1983/netwatch)
+
+Diagnóstico de rede no terminal: mostra o tráfego ao vivo, cada conexão aberta com o programa por trás dela e a latência de cada salto até o destino.
+
+**Alternativa a:** Little Snitch (só para ver, sem bloquear) e Wireshark
+
+**Para que serve:**
+- Descobrir qual programa está usando a internet ou deixando tudo lento
+- Ver para onde o computador está se conectando
+- Investigar queda e lentidão de rede sem instalar nada pesado
+
+**Como começar:** `brew install netwatch` e rode `netwatch` no terminal.
+
+**Nível:** Médio · **Precisa de:** Terminal · **Licença:** MIT · **Estrelas:** 3,9k · **Último push:** 03/12/2026 · **Situação:** Ativo
+
+> **Atenção:** Para ver o conteúdo dos pacotes, pede permissão de captura (administrador). Sem ela, mostra conexões e tráfego.
 
 ### Plane
 
@@ -1933,6 +1991,25 @@ Ferramenta oficial da OpenAI que procura falhas de segurança no seu código, co
 
 > **Atenção:** Feita para o Codex: o seu código é analisado pela OpenAI. Tem a opção de publicar relatórios na nuvem da OpenAI; não use em código de empresa sem autorização.
 
+### grepai
+
+`Terminal` · [yoanbernabeu/grepai](https://github.com/yoanbernabeu/grepai)
+
+Busca no código pelo significado, e não só pela palavra exata, rodando inteira no seu computador. O agente acha o trecho certo mais rápido e gasta menos tokens.
+
+**Alternativa a:** Busca do Cursor
+
+**Para que serve:**
+- Perguntar "onde o sistema calcula a taxa?" e cair direto no arquivo certo
+- Mostrar ao agente quem chama cada função antes de alterar
+- Economizar tokens do Claude Code em projetos grandes
+
+**Como começar:** `brew install yoanbernabeu/tap/grepai`, `ollama pull nomic-embed-text` e, na pasta do projeto, `grepai init` e `grepai watch`.
+
+**Nível:** Médio · **Precisa de:** Terminal, Claude Code · **Licença:** MIT · **Estrelas:** 2k · **Último push:** 02/11/2026 · **Situação:** Ativo
+
+> **Atenção:** Precisa de um modelo de embeddings: o padrão é o Ollama no próprio computador, então o código não sai da máquina.
+
 ### Open Code Review
 
 `Skill` · [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
@@ -1985,6 +2062,25 @@ Skill que te ajuda a entender o código que a IA escreveu por você: em vez de e
 **Nível:** Médio · **Precisa de:** Claude Code, Terminal · **Licença:** MIT · **Estrelas:** 1,9k · **Último push:** 19/11/2026 · **Situação:** Novo
 
 > **Atenção:** Ela só faz perguntas, não dá a resposta pronta: é proposital. O instalador coloca a skill em todos os agentes que achar no projeto.
+
+### Repowise
+
+`Terminal` · [repowise-dev/repowise](https://github.com/repowise-dev/repowise)
+
+Indexa o código, o histórico do git e os testes de um projeto no seu computador e entrega isso ao agente de IA: mapa da arquitetura, partes arriscadas, código morto e documentação gerada.
+
+**Alternativa a:** DeepWiki
+
+**Para que serve:**
+- Fazer o Claude Code entender um projeto grande antes de mexer nele
+- Ver num painel quais arquivos mais quebram e quem mexe em cada parte
+- Achar chave ou senha que foi parar no código ou no histórico do git
+
+**Como começar:** `uv tool install repowise` (precisa de Python 3.11+), depois `repowise init --yes --no-prose` dentro do projeto e `repowise serve` para abrir o painel.
+
+**Nível:** Médio · **Precisa de:** Terminal, Claude Code · **Licença:** AGPL-3.0 · **Estrelas:** 8,5k · **Último push:** 02/12/2026 · **Situação:** Ativo
+
+> **Atenção:** A indexação roda local e não usa IA nem chave. A busca por significado é opcional e pode usar um modelo local no Ollama. Licença AGPL: pode usar à vontade; se modificar e oferecer como serviço, precisa abrir o código.
 
 ### ThinkRail
 
@@ -2164,4 +2260,4 @@ Conhece uma ferramenta de IA de código aberto que resolve um problema real? [Ab
 
 O conteúdo desta lista está sob [CC BY 4.0](LICENSE): pode copiar e adaptar, dando o crédito. Cada ferramenta tem a sua própria licença, indicada no item.
 
-Estrelas e data do último push conferidos no GitHub. Lista gerada em 02/12/2026.
+Estrelas e data do último push conferidos no GitHub. Lista gerada em 03/12/2026.
