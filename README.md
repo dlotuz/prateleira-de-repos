@@ -1,6 +1,6 @@
 # Prateleira de Repositórios
 
-Repositórios de IA de código aberto, separados pelo que você quer fazer. São 127 até agora. Cada um diz o que faz, o que precisa para rodar, quanto custa e qual produto conhecido ele substitui.
+Repositórios de IA de código aberto, separados pelo que você quer fazer. São 128 até agora. Cada um diz o que faz, o que precisa para rodar, quanto custa e qual produto conhecido ele substitui.
 
 **Versão com filtros:** https://www.productweekly.com.br/prateleira
 
@@ -62,7 +62,7 @@ Antes de instalar, verifique este repositório: <link do repositório>. Leia o R
 - [Deixar o design feito com IA mais bonito](#deixar-o-design-feito-com-ia-mais-bonito) (12)
 - [Organizar o dia a dia](#organizar-o-dia-a-dia) (15)
 - [Finanças, viagem e currículo](#financas-viagem-e-curriculo) (5)
-- [Agentes e automação](#agentes-e-automacao) (17)
+- [Agentes e automação](#agentes-e-automacao) (18)
 - [Cursos, área de membros e comunidade](#cursos-area-de-membros-e-comunidade) (3)
 - [Construir apps e interfaces](#construir-apps-e-interfaces) (18)
 
@@ -1817,6 +1817,22 @@ Alternativa aberta ao Claude Cowork: agentes que trabalham nos arquivos do seu c
 
 > **Atenção:** Licença mista: a maior parte é aberta, mas a pasta `ee/` tem licença comercial própria. O agente mexe nos seus arquivos: comece por uma pasta de teste.
 
+### Orkas
+
+`App` · [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas)
+
+Aplicativo de desktop em que um agente coordenador divide um pedido em tarefas e reúne o trabalho de agentes especializados.
+
+**Para que serve:**
+- Pedir uma pesquisa e usar o resultado como base para um texto
+- Ver o progresso de uma tarefa e revisar os arquivos entregues
+
+**Como começar:** No macOS ou Windows, baixe o aplicativo pelo link do README. Configure o modelo e comece com uma tarefa curta que use materiais de teste.
+
+**Nível:** Fácil · **Precisa de:** Instalar e usar · **Licença:** MIT · **Estrelas:** 7,4k · **Último push:** 14/12/2026 · **Situação:** Ativo
+
+> **Atenção:** O aplicativo de código aberto usa o modelo que você configurar. O provedor pode cobrar pelo uso. As chamadas para modelos remotos enviam os dados necessários ao serviço escolhido.
+
 ### Flowise
 
 `App` · [FlowiseAI/Flowise](https://github.com/FlowiseAI/Flowise)
@@ -2298,4 +2314,4 @@ Conhece uma ferramenta de IA de código aberto que resolve um problema real? [Ab
 
 O conteúdo desta lista está sob [CC BY 4.0](LICENSE): pode copiar e adaptar, dando o crédito. Cada ferramenta tem a sua própria licença, indicada no item.
 
-Estrelas e data do último push conferidos no GitHub. Lista gerada em 10/12/2026.
+Estrelas e data do último push conferidos no GitHub. Lista gerada em 14/12/2026.

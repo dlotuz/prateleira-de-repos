@@ -3672,5 +3672,33 @@
     "imagem": "https://opengraph.githubassets.com/29ecbc093de1338b87bdb45432fef85abc8bb98c5011471b6fc9507ad89c46b8/HKUDS/Game-Anything",
     "primeiro_passo": "Clone o repositório, rode `npm install` e `bash scripts/install.sh <pasta-do-projeto>`; abra a pasta no Claude Code e peça \"Use `ga-start` para fazer um jogo sobre ...\".",
     "testado": false
+  },
+  {
+    "nome": "Orkas",
+    "repo": "Orkas-AI/Orkas",
+    "url": "https://github.com/Orkas-AI/Orkas",
+    "tipo": "app",
+    "categoria": "agent",
+    "destaque": "media",
+    "o_que_faz": "Aplicativo de desktop em que um agente coordenador divide um pedido em tarefas e reúne o trabalho de agentes especializados.",
+    "para_que_serve": [
+      "Pedir uma pesquisa e usar o resultado como base para um texto",
+      "Ver o progresso de uma tarefa e revisar os arquivos entregues"
+    ],
+    "alternativa_a": null,
+    "precisa": [
+      "Instalar e usar"
+    ],
+    "atencao": "O aplicativo de código aberto usa o modelo que você configurar. O provedor pode cobrar pelo uso. As chamadas para modelos remotos enviam os dados necessários ao serviço escolhido.",
+    "atencao_forte": false,
+    "licenca": "MIT",
+    "licenca_alerta": false,
+    "estrelas": "7,4k",
+    "ultimo_push": "14/12/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": null,
+    "primeiro_passo": "No macOS ou Windows, baixe o aplicativo pelo link do README. Configure o modelo e comece com uma tarefa curta que use materiais de teste.",
+    "testado": false
   }
 ]
