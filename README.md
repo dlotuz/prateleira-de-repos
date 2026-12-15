@@ -1,6 +1,6 @@
 # Prateleira de Repositórios
 
-Repositórios de IA de código aberto, separados pelo que você quer fazer. São 127 até agora. Cada um diz o que faz, o que precisa para rodar, quanto custa e qual produto conhecido ele substitui.
+Repositórios de IA de código aberto, separados pelo que você quer fazer. São 128 até agora. Cada um diz o que faz, o que precisa para rodar, quanto custa e qual produto conhecido ele substitui.
 
 **Versão com filtros:** https://www.productweekly.com.br/prateleira
 
@@ -59,7 +59,7 @@ Antes de instalar, verifique este repositório: <link do repositório>. Leia o R
 - [Transcrever e trabalhar com voz](#transcrever-e-trabalhar-com-voz) (7)
 - [Criar e editar vídeo](#criar-e-editar-video) (26)
 - [Design, apresentações e imagens](#design-apresentacoes-e-imagens) (13)
-- [Deixar o design feito com IA mais bonito](#deixar-o-design-feito-com-ia-mais-bonito) (12)
+- [Deixar o design feito com IA mais bonito](#deixar-o-design-feito-com-ia-mais-bonito) (13)
 - [Organizar o dia a dia](#organizar-o-dia-a-dia) (15)
 - [Finanças, viagem e currículo](#financas-viagem-e-curriculo) (5)
 - [Agentes e automação](#agentes-e-automacao) (17)
@@ -1167,6 +1167,25 @@ Skill para sites imersivos que contam a história pela rolagem, com padrão de d
 **Como começar:** Sem instrução específica. Passe o link para a sua IA (Claude Code, Codex…) e peça para ela instalar: `https://github.com/nateherkai/scroll-craft`
 
 **Nível:** Médio · **Precisa de:** Claude Code · **Licença:** MIT · **Estrelas:** 4,7k · **Último push:** 30/09/2026 · **Situação:** Ativo
+
+### Scrolltide AI Studio
+
+`Skill` · [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill)
+
+Skill que faz o Claude criar sites que se mexem quando você rola, partindo do código completo de 9 sites reais da Scrolltide: filme comandado pela rolagem, camadas em paralaxe e caminhos que se desenham. No fim, tira prints da rolagem no computador e no celular e corrige o que achar.
+
+**Alternativa a:** Templates pagos de site animado
+
+**Para que serve:**
+- Fazer a landing page de um produto com um momento marcante na rolagem
+- Deixar um portfólio com menos cara de template
+- Gerar um prompt pronto para Lovable, Bolt, v0 ou Cursor
+
+**Como começar:** No Claude Code: `/plugin marketplace add scrolltide/ai-studio-skill` e `/plugin install ai-studio@scrolltide`; para os prints, no projeto, `npm i -D playwright && npx playwright install chromium`.
+
+**Nível:** Fácil · **Precisa de:** Claude Code ou claude.ai, Node.js (para os prints) · **Licença:** MIT + uso restrito · **Estrelas:** 1,4k · **Último push:** 03/12/2026 · **Situação:** Novo
+
+> **Atenção:** Licença mista: as instruções da skill são MIT; os 9 sites de base são da Scrolltide e podem ser usados em sites seus e de clientes, inclusive pagos, mas não revendidos como template. É a porta de entrada da Scrolltide, que vende mais modelos.
 
 ### Taste Skill
 
@@ -2298,4 +2317,4 @@ Conhece uma ferramenta de IA de código aberto que resolve um problema real? [Ab
 
 O conteúdo desta lista está sob [CC BY 4.0](LICENSE): pode copiar e adaptar, dando o crédito. Cada ferramenta tem a sua própria licença, indicada no item.
 
-Estrelas e data do último push conferidos no GitHub. Lista gerada em 10/12/2026.
+Estrelas e data do último push conferidos no GitHub. Lista gerada em 15/12/2026.

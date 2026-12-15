@@ -3672,5 +3672,35 @@
     "imagem": "https://opengraph.githubassets.com/29ecbc093de1338b87bdb45432fef85abc8bb98c5011471b6fc9507ad89c46b8/HKUDS/Game-Anything",
     "primeiro_passo": "Clone o repositório, rode `npm install` e `bash scripts/install.sh <pasta-do-projeto>`; abra a pasta no Claude Code e peça \"Use `ga-start` para fazer um jogo sobre ...\".",
     "testado": false
+  },
+  {
+    "nome": "Scrolltide AI Studio",
+    "repo": "scrolltide/ai-studio-skill",
+    "url": "https://github.com/scrolltide/ai-studio-skill",
+    "tipo": "skill",
+    "categoria": "skill",
+    "destaque": "media",
+    "o_que_faz": "Skill que faz o Claude criar sites que se mexem quando você rola, partindo do código completo de 9 sites reais da Scrolltide: filme comandado pela rolagem, camadas em paralaxe e caminhos que se desenham. No fim, tira prints da rolagem no computador e no celular e corrige o que achar.",
+    "para_que_serve": [
+      "Fazer a landing page de um produto com um momento marcante na rolagem",
+      "Deixar um portfólio com menos cara de template",
+      "Gerar um prompt pronto para Lovable, Bolt, v0 ou Cursor"
+    ],
+    "alternativa_a": "Templates pagos de site animado",
+    "precisa": [
+      "Claude Code ou claude.ai",
+      "Node.js (para os prints)"
+    ],
+    "atencao": "Licença mista: as instruções da skill são MIT; os 9 sites de base são da Scrolltide e podem ser usados em sites seus e de clientes, inclusive pagos, mas não revendidos como template. É a porta de entrada da Scrolltide, que vende mais modelos.",
+    "atencao_forte": false,
+    "licenca": "MIT + uso restrito",
+    "licenca_alerta": true,
+    "estrelas": "1,4k",
+    "ultimo_push": "03/12/2026",
+    "situacao": "Novo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/445212525067b662ef7c64925ee95f287c3cf34bde663e9b2fdb41f7ab9ff78f/scrolltide/ai-studio-skill",
+    "primeiro_passo": "No Claude Code: `/plugin marketplace add scrolltide/ai-studio-skill` e `/plugin install ai-studio@scrolltide`; para os prints, no projeto, `npm i -D playwright && npx playwright install chromium`.",
+    "testado": false
   }
 ]
