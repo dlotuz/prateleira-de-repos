@@ -1,6 +1,6 @@
 # Prateleira de Repositórios
 
-Repositórios de IA de código aberto, separados pelo que você quer fazer. São 128 até agora. Cada um diz o que faz, o que precisa para rodar, quanto custa e qual produto conhecido ele substitui.
+Repositórios de IA de código aberto, separados pelo que você quer fazer. São 129 até agora. Cada um diz o que faz, o que precisa para rodar, quanto custa e qual produto conhecido ele substitui.
 
 **Versão com filtros:** https://www.productweekly.com.br/prateleira
 
@@ -59,7 +59,7 @@ Antes de instalar, verifique este repositório: <link do repositório>. Leia o R
 - [Transcrever e trabalhar com voz](#transcrever-e-trabalhar-com-voz) (7)
 - [Criar e editar vídeo](#criar-e-editar-video) (26)
 - [Design, apresentações e imagens](#design-apresentacoes-e-imagens) (13)
-- [Deixar o design feito com IA mais bonito](#deixar-o-design-feito-com-ia-mais-bonito) (13)
+- [Deixar o design feito com IA mais bonito](#deixar-o-design-feito-com-ia-mais-bonito) (14)
 - [Organizar o dia a dia](#organizar-o-dia-a-dia) (15)
 - [Finanças, viagem e currículo](#financas-viagem-e-curriculo) (5)
 - [Agentes e automação](#agentes-e-automacao) (17)
@@ -1136,6 +1136,23 @@ Skill completa de design de logo: princípios, processo, desenho em SVG, ferrame
 **Como começar:** Sem instrução específica. Passe o link para a sua IA (Claude Code, Codex…) e peça para ela instalar: `https://github.com/kaankiziltug/logo-design-skill`
 
 **Nível:** Médio · **Precisa de:** Claude Code · **Licença:** MIT · **Estrelas:** 7,2k · **Último push:** 13/11/2026 · **Situação:** Ativo
+
+### no-slop-ui
+
+`Skill` · [LeoStehlik/no-slop-ui](https://github.com/LeoStehlik/no-slop-ui)
+
+Skill de revisão de tela interna: dashboard, formulário e tabela. Dá ao agente um checklist para achar ação escondida, tabela difícil de ler e enfeite que atrapalha a tarefa, e fecha com veredito PASS, REVISE ou ESCALATE.
+
+**Para que serve:**
+- Revisar painel ou tela de sistema antes de entregar: o que a pessoa precisa fazer aparece primeiro?
+- Conferir a tela no celular, no tablet e no desktop, com estado vazio, erro e carregando
+- Usar só o prompt do README, sem instalar nada
+
+**Como começar:** Teste sem instalar: passe o SKILL.md e o prompt do README para a sua IA revisar uma tela. Para instalar: `npx skills@1.10.1 add https://github.com/LeoStehlik/no-slop-ui --skill no-slop-ui`.
+
+**Nível:** Médio · **Precisa de:** Claude Code, Terminal · **Licença:** MIT · **Estrelas:** 233 · **Último push:** 16/12/2026 · **Situação:** Ativo
+
+> **Atenção:** Repo pequeno e de um autor só. É só texto (regras e checklist), sem hook nem programa. Para landing page, use a Taste Skill ou o Impeccable; este é para tela de trabalho.
 
 ### Photo Flipbook
 
@@ -2317,4 +2334,4 @@ Conhece uma ferramenta de IA de código aberto que resolve um problema real? [Ab
 
 O conteúdo desta lista está sob [CC BY 4.0](LICENSE): pode copiar e adaptar, dando o crédito. Cada ferramenta tem a sua própria licença, indicada no item.
 
-Estrelas e data do último push conferidos no GitHub. Lista gerada em 15/12/2026.
+Estrelas e data do último push conferidos no GitHub. Lista gerada em 23/12/2026.

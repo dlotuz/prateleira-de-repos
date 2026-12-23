@@ -3702,5 +3702,35 @@
     "imagem": "https://opengraph.githubassets.com/445212525067b662ef7c64925ee95f287c3cf34bde663e9b2fdb41f7ab9ff78f/scrolltide/ai-studio-skill",
     "primeiro_passo": "No Claude Code: `/plugin marketplace add scrolltide/ai-studio-skill` e `/plugin install ai-studio@scrolltide`; para os prints, no projeto, `npm i -D playwright && npx playwright install chromium`.",
     "testado": false
+  },
+  {
+    "nome": "no-slop-ui",
+    "repo": "LeoStehlik/no-slop-ui",
+    "url": "https://github.com/LeoStehlik/no-slop-ui",
+    "tipo": "skill",
+    "categoria": "skill",
+    "destaque": "media",
+    "o_que_faz": "Skill de revisão de tela interna: dashboard, formulário e tabela. Dá ao agente um checklist para achar ação escondida, tabela difícil de ler e enfeite que atrapalha a tarefa, e fecha com veredito PASS, REVISE ou ESCALATE.",
+    "para_que_serve": [
+      "Revisar painel ou tela de sistema antes de entregar: o que a pessoa precisa fazer aparece primeiro?",
+      "Conferir a tela no celular, no tablet e no desktop, com estado vazio, erro e carregando",
+      "Usar só o prompt do README, sem instalar nada"
+    ],
+    "alternativa_a": null,
+    "precisa": [
+      "Claude Code",
+      "Terminal"
+    ],
+    "atencao": "Repo pequeno e de um autor só. É só texto (regras e checklist), sem hook nem programa. Para landing page, use a Taste Skill ou o Impeccable; este é para tela de trabalho.",
+    "atencao_forte": false,
+    "licenca": "MIT",
+    "licenca_alerta": false,
+    "estrelas": "233",
+    "ultimo_push": "16/12/2026",
+    "situacao": "Ativo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/2f72bec34ecff4cdafceffb3a7e1f2c0295313d7/LeoStehlik/no-slop-ui",
+    "primeiro_passo": "Teste sem instalar: passe o SKILL.md e o prompt do README para a sua IA revisar uma tela. Para instalar: `npx skills@1.10.1 add https://github.com/LeoStehlik/no-slop-ui --skill no-slop-ui`.",
+    "testado": false
   }
 ]
